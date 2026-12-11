@@ -359,6 +359,22 @@
     white-space: nowrap;
 }
 
+.menu-line-action {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: var(--space-3);
+}
+
+@media (max-width: 767px) {
+    .menu-line-action {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        width: 100%;
+    }
+}
+
 .menu-line .tags {
     display: flex;
     gap: 6px;

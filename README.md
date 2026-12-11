@@ -4,8 +4,8 @@ A complete, multipage restaurant website template built with **HTML, CSS, Bootst
 vanilla JavaScript** - no framework, no build step, no TypeScript. Designed for fine dining,
 tasting menus, bistros and wine bars.
 
-**Live demo:** https://jawadiftikhar-dev.github.io/sorelle-24-restaurant-theme/
-**Download / source:** https://github.com/jawadiftikhar-dev/sorelle-24-restaurant-theme
+**Live demo:** https://jawadiftikhar-dev.github.io/sorelle-24-restaurant/
+**Download / source:** https://github.com/jawadiftikhar-dev/sorelle-24-restaurant
 
 If you are searching for a *free restaurant website template*, a *Bootstrap 5 restaurant
 theme*, or an *open source HTML CSS website to download*, this is it - clone it, keep the
@@ -101,7 +101,7 @@ there are no CDN dependencies left.
   them to your booking engine, Formspree/Basin or your own API before going live.
 - **Social links:** they point to the platform home pages - replace them with real profiles.
 - **Domain:** canonical, Open Graph and sitemap URLs use the GitHub Pages address. Search
-  and replace `https://jawadiftikhar-dev.github.io/sorelle-24-restaurant-theme/` with your
+  and replace `https://jawadiftikhar-dev.github.io/sorelle-24-restaurant/` with your
   own domain if you deploy elsewhere.
 
 ## Deploy on GitHub Pages

@@ -91,24 +91,6 @@
                 },
             ];
 
-            const experiences = [
-                {
-                    name: "Classic Tasting",
-                    price: 295,
-                    desc: "14 courses + non-alcoholic pairing",
-                },
-                {
-                    name: "Extended Tasting",
-                    price: 365,
-                    desc: "17 courses + wine flight",
-                },
-                {
-                    name: "Chef’s Table",
-                    price: 475,
-                    desc: "19 courses + full experience",
-                },
-            ];
-
             const menuItems = {
                 first: [
                     {
@@ -130,6 +112,13 @@
                         name: "Foie Gras Torchon",
                         price: 46,
                         desc: "Sauternes cured • organic quince mostarda • brioche slice",
+                        img: "./assets/images/photo-1546069901-ba9599a7e63c-w300.jpg",
+                    },
+                    {
+                        id: 213,
+                        name: "Chestnut Velouté",
+                        price: 24,
+                        desc: "Roasted chestnut • smoked cream • black truffle",
                         img: "./assets/images/photo-1546069901-ba9599a7e63c-w300.jpg",
                     },
                 ],
@@ -154,6 +143,20 @@
                         price: 64,
                         desc: "Fontainebleau morels • aged vin jaune broth • sweet tarragon",
                         img: "./assets/images/photo-1506084868230-bb9d95c24759-w300.jpg",
+                    },
+                    {
+                        id: 214,
+                        name: "Grilled Langoustine",
+                        price: 58,
+                        desc: "Vine-cutting grill • shellfish bisque • tarragon",
+                        img: "./assets/images/photo-1599084993091-1cb5c0721cc6-w300.jpg",
+                    },
+                    {
+                        id: 215,
+                        name: "Oyster Mushroom Coquillage",
+                        price: 36,
+                        desc: "Grilled oyster mushroom • seaweed butter • lemon",
+                        img: "./assets/images/photo-1553621042-f6e147245754-w300.jpg",
                     },
                 ],
                 dessert: [
@@ -262,16 +265,6 @@
                 store: new Map(),
                 initialize() {
                     dishes.forEach(item => this.store.set(item.id, { ...item }));
-                    experiences.forEach((item, index) => {
-                        const calculatedId = 100 + index;
-                        this.store.set(calculatedId, {
-                            id: calculatedId,
-                            name: item.name,
-                            price: item.price,
-                            desc: item.desc,
-                            img: "./assets/images/photo-1559339352-11d035aa65de-w150.jpg"
-                        });
-                    });
                     Object.values(menuItems).flat().forEach(item => this.store.set(item.id, { ...item }));
                 },
                 get(id) {
@@ -402,37 +395,6 @@
                             }, 1000);
                         }
                     }
-                },
-
-                // Render Current Menu Panel Category
-                renderMenu(category) {
-                    const container = document.getElementById("menuContent");
-                    if (!container) return;
-                    const items = menuItems[category] || [];
-
-                    container.innerHTML = items
-                        .map(
-                            (item) => `
-                        <div class="menu-item-row">
-                            <div class="menu-item-img-wrapper">
-                                <img src="${item.img}" alt="${escapeHTML(item.name)}" loading="lazy" decoding="async">
-                            </div>
-                            <div class="menu-item-details">
-                                <div class="menu-item-head">
-                                    <div class="menu-item-name">${escapeHTML(item.name)}</div>
-                                    <div class="menu-item-price">€${item.price}</div>
-                                </div>
-                                <div class="menu-item-desc">${escapeHTML(item.desc)}</div>
-                            </div>
-                            <div class="menu-item-action">
-                                <button class="menu-add-btn btn-menu-add" type="button" data-id="${item.id}" aria-label="Add ${escapeHTML(item.name)} to your reservation bag">
-                                    <i class="bi bi-bag-plus" aria-hidden="true"></i>
-                                </button>
-                            </div>
-                        </div>
-                    `
-                        )
-                        .join("");
                 },
 
                 // Render Cart Details inside Offcanvas Body
@@ -574,7 +536,7 @@
                 initialize() {
                     // General Event Delegation for Interactive Components
                     document.addEventListener("click", (e) => {
-                        // 1. Signature Dish - Add Button
+                        // 1. Add Button (dishes, menu lines, pairings)
                         const btnAddDish = e.target.closest(".add-to-bag");
                         if (btnAddDish) {
                             const id = parseInt(btnAddDish.dataset.id, 10);
@@ -582,23 +544,7 @@
                             return;
                         }
 
-                        // 2. Menu Explorer Card - Add Button
-                        const btnAddMenu = e.target.closest(".btn-menu-add");
-                        if (btnAddMenu) {
-                            const id = parseInt(btnAddMenu.dataset.id, 10);
-                            Atelier.handleItemAddition(id, btnAddMenu);
-                            return;
-                        }
-
-                        // 3. Carousel Special Item - Add Button
-                        const btnAddSpec = e.target.closest(".btn-spec-add");
-                        if (btnAddSpec) {
-                            const id = parseInt(btnAddSpec.dataset.id, 10);
-                            Atelier.handleItemAddition(id, btnAddSpec);
-                            return;
-                        }
-
-                        // 4. Offcanvas Decr Qty Button
+                        // 2. Offcanvas Decr Qty Button
                         const btnDecr = e.target.closest(".btn-qty-decrement");
                         if (btnDecr) {
                             const id = parseInt(btnDecr.dataset.id, 10);
@@ -635,80 +581,6 @@
             };
 
             // ============== USER INTERACTIONS & WIDGET SETUP ==============
-
-            function addExperience(index) {
-                const exp = experiences[index];
-                if (!exp) return;
-                const calculatedId = 100 + index;
-                StateManager.addToCart(calculatedId);
-                showToast(`${exp.name} added`);
-
-                const reservationSection = document.getElementById("reserve");
-                if (reservationSection) {
-                    const behavior = window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth";
-                    reservationSection.scrollIntoView({ behavior });
-                }
-            }
-
-            function setupMenuTabs() {
-                const tabs = document.getElementById("menuTabs");
-                if (!tabs) return;
-
-                const tabEls = Array.from(tabs.querySelectorAll(".menu-tab"));
-                const panel = document.getElementById("menuContent");
-
-                const activate = (tab) => {
-                    tabEls.forEach((t) => {
-                        t.classList.remove("active");
-                        t.setAttribute("aria-selected", "false");
-                        t.tabIndex = -1;
-                    });
-                    tab.classList.add("active");
-                    tab.setAttribute("aria-selected", "true");
-                    tab.tabIndex = 0;
-                    if (panel && tab.id) panel.setAttribute("aria-labelledby", tab.id);
-                    Atelier.renderMenu(tab.dataset.category);
-                };
-
-                tabEls.forEach((tab, index) => {
-                    tab.addEventListener("click", () => activate(tab));
-                    tab.addEventListener("keydown", (event) => {
-                        let next = null;
-                        if (event.key === "ArrowRight") next = tabEls[(index + 1) % tabEls.length];
-                        if (event.key === "ArrowLeft") next = tabEls[(index - 1 + tabEls.length) % tabEls.length];
-                        if (event.key === "Home") next = tabEls[0];
-                        if (event.key === "End") next = tabEls[tabEls.length - 1];
-                        if (next) {
-                            event.preventDefault();
-                            next.focus();
-                            activate(next);
-                        }
-                    });
-                });
-
-                Atelier.renderMenu("first");
-            }
-
-            function setupCategorySpotlight() {
-                document.querySelectorAll(".cat-card").forEach((card) => {
-                    card.addEventListener("click", () => {
-                        const filter = card.dataset.filter;
-                        let category = "first";
-
-                        if (filter === "starters") category = "first";
-                        else if (filter === "mains") category = "second";
-                        else if (filter === "desserts") category = "dessert";
-                        else if (filter === "drinks") category = "wine";
-
-                        const tab = document.querySelector(`.menu-tab[data-category="${category}"]`);
-                        if (tab) {
-                            document.querySelectorAll(".menu-tab").forEach((t) => t.classList.remove("active"));
-                            tab.classList.add("active");
-                            Atelier.renderMenu(category);
-                        }
-                    });
-                });
-            }
 
             function setupTableSelector() {
                 const selector = document.getElementById("tableSelector");
@@ -955,65 +827,6 @@
                 document.querySelectorAll(".counter").forEach((c) => observer.observe(c));
             }
 
-            function setupSpecialsSlider() {
-                const inner = document.getElementById("specInner");
-                if (!inner) return;
-                const selections = dishes.slice(0, 8);
-
-                const slidesCount = () => {
-                    if (window.innerWidth < 576) return 1;
-                    if (window.innerWidth < 992) return 2;
-                    return 3;
-                };
-
-                let lastSlidesCount = 0;
-
-                function rebuildSlider() {
-                    const currentCount = slidesCount();
-                    if (currentCount === lastSlidesCount) return;
-                    lastSlidesCount = currentCount;
-
-                    let markup = "";
-                    for (let i = 0; i < selections.length; i += currentCount) {
-                        const chunk = selections.slice(i, i + currentCount);
-                        const activeClass = i === 0 ? "active" : "";
-
-                        markup += `<div class="carousel-item ${activeClass}"><div class="row">`;
-
-                        chunk.forEach((item) => {
-                            const originalPriceMarkup = item.old
-                                ? `<s class="text-muted small me-2">€${item.old}</s>`
-                                : "";
-                            markup += `
-                        <div class="col-12 col-sm-${12 / currentCount}">
-                            <div class="spec-mini">
-                                <img src="${item.img}" alt="${escapeHTML(item.name)}" loading="lazy" decoding="async">
-                                <div class="flex-grow-1">
-                                    <div class="rate"><i class="bi bi-star-fill"></i> ${item.rating.toFixed(1)}</div>
-                                    <h3>${escapeHTML(item.name)}</h3>
-                                    <div class="d-flex align-items-center justify-content-between mt-1">
-                                        <span class="price">${originalPriceMarkup}<strong>€${item.price}</strong></span>
-                                        <button class="add-btn btn-spec-add" type="button" data-id="${item.id}" aria-label="Add ${escapeHTML(item.name)} to your reservation"><i class="bi bi-bag-plus" aria-hidden="true"></i></button>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    `;
-                        });
-
-                        markup += `</div></div>`;
-                    }
-                    inner.innerHTML = markup;
-                }
-
-                rebuildSlider();
-                let resizeDebounce;
-                window.addEventListener("resize", () => {
-                    clearTimeout(resizeDebounce);
-                    resizeDebounce = setTimeout(rebuildSlider, 150);
-                });
-            }
-
             // ============== NEWSLETTER SIGNUP ==============
             const newsForm = document.getElementById("newsForm");
             const newsMsg = document.getElementById("newsMsg");
@@ -1106,15 +919,12 @@
                 StateManager.initialize();
 
                 Atelier.renderDishes();
-                setupMenuTabs();
-                setupCategorySpotlight();
                 setupTableSelector();
                 renderFAQ();
                 setupSearch();
                 setupNavbar();
                 setupReveal();
                 setupCounters();
-                setupSpecialsSlider();
                 ActionDelegator.initialize();
 
                 Atelier.updateAllUI();
@@ -1131,8 +941,7 @@
                 }, 450);
             }
 
-            // Expose the two functions used by inline markup on the home page.
-            window.addExperience = addExperience;
+            // Expose the function used by inline markup on the gallery page.
             window.playSound = playSound;
 
             if (document.readyState === "loading") {
