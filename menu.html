@@ -1,0 +1,608 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Menu | SORELLE 24 Paris</title>
+    <meta name="description"
+        content="The current SORELLE 24 menu: a fourteen-course French tasting journey, à la carte plates from the Marais kitchen, and a deep Jura-led wine cellar. Prices and dietary notes included." />
+    <link rel="canonical" href="https://jawadiftikhar-dev.github.io/sorelle-24-restaurant-theme/menu.html" />
+    <meta name="theme-color" content="#f8f5f1" />
+    <meta name="robots" content="index, follow" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="SORELLE 24" />
+    <meta property="og:title" content="Menu | SORELLE 24 Paris" />
+    <meta property="og:description"
+        content="Fourteen courses, à la carte plates, and a Jura-led cellar. The current menu from our Paris kitchen." />
+    <meta property="og:url" content="https://jawadiftikhar-dev.github.io/sorelle-24-restaurant-theme/menu.html" />
+    <meta property="og:image"
+        content="https://jawadiftikhar-dev.github.io/sorelle-24-restaurant-theme/assets/images/photo-1414235077428-338989a2e8c0-w1200.jpg" />
+    <meta property="og:image:alt" content="A plated course at SORELLE 24" />
+    <meta property="og:locale" content="en_US" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Menu | SORELLE 24 Paris" />
+    <meta name="twitter:description" content="The current tasting menu, à la carte plates and wine cellar." />
+    <meta name="twitter:image"
+        content="https://jawadiftikhar-dev.github.io/sorelle-24-restaurant-theme/assets/images/photo-1414235077428-338989a2e8c0-w1200.jpg" />
+
+    <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
+    <link rel="manifest" href="./site.webmanifest" />
+
+    <link href="./assets/vendor/bootstrap/bootstrap.min.css" rel="stylesheet" />
+    <link href="./assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet" />
+
+    <link rel="preload" href="./assets/fonts/instrument-sans-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="./assets/fonts/playfair-display-500-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="./styles/fonts.css">
+    <link rel="stylesheet" href="./styles/design-system.css">
+    <link rel="stylesheet" href="./styles/global.css">
+    <link rel="stylesheet" href="./styles/main.css">
+    <link rel="stylesheet" href="./styles/pages.css">
+    <link rel="stylesheet" href="./styles/responsive.css">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Menu",
+      "name": "The SORELLE 24 tasting menu",
+      "inLanguage": "en",
+      "url": "https://jawadiftikhar-dev.github.io/sorelle-24-restaurant-theme/menu.html",
+      "hasMenuSection": [
+        { "@type": "MenuSection", "name": "Opening" },
+        { "@type": "MenuSection", "name": "From the sea" },
+        { "@type": "MenuSection", "name": "From the fire" },
+        { "@type": "MenuSection", "name": "Sweet & cheese" },
+        { "@type": "MenuSection", "name": "Wine & bar" }
+      ]
+    }
+    </script>
+</head>
+
+<body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <!-- Topbar -->
+    <div class="topbar py-2 small">
+        <div class="container d-flex justify-content-between align-items-center gap-3">
+            <div>
+                <a href="contact.html">28 Rue des Archives, Paris</a> •
+                <a href="tel:+33142782900">+33 1 42 78 29 00</a>
+            </div>
+            <div class="d-none d-md-block">TUE–SAT • 19:00–23:30</div>
+        </div>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-xl sticky-top" id="navbar" aria-label="Primary">
+        <div class="container">
+            <a class="nav-brand" href="index.html">SORELLE 24 <span>PARIS</span></a>
+
+            <div class="d-flex align-items-center gap-2 gap-lg-3">
+                <div class="d-none d-xl-flex gap-1 align-items-center">
+                    <a class="nav-link" href="about.html">About</a>
+                    <a class="nav-link" href="menu.html" aria-current="page">Menu</a>
+                    <a class="nav-link" href="experiences.html">Experiences</a>
+                    <a class="nav-link" href="gallery.html">Gallery</a>
+                    <a class="nav-link" href="journal.html">Journal</a>
+                    <a class="nav-link" href="contact.html">Contact</a>
+                    <a class="nav-link" href="https://github.com/jawadiftikhar-dev/sorelle-24-restaurant-theme" target="_blank" rel="noopener">Download</a>
+                </div>
+
+                <button class="cart-btn" type="button" data-bs-toggle="offcanvas" data-bs-target="#cartOffcanvas"
+                    aria-controls="cartOffcanvas" aria-label="Open your selections">
+                    <i class="bi bi-bag" aria-hidden="true"></i>
+                    <span class="cart-badge" id="cartBadge" aria-hidden="true">0</span>
+                </button>
+
+                <button class="btn btn-outline nav-icon-btn" type="button" data-bs-toggle="offcanvas"
+                    data-bs-target="#searchOffcanvas" aria-controls="searchOffcanvas" aria-label="Search the site">
+                    <i class="bi bi-search" aria-hidden="true"></i>
+                </button>
+
+                <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu"
+                    aria-controls="navMenu" aria-expanded="false" aria-label="Open navigation menu">
+                    <i class="bi bi-list fs-2" aria-hidden="true"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="collapse navbar-collapse" id="navMenu">
+        <div class="container d-xl-none py-3 bg-white border-top">
+            <div class="d-flex flex-column gap-2">
+                <a class="nav-link" href="about.html">About</a>
+                <a class="nav-link" href="menu.html">Menu</a>
+                <a class="nav-link" href="experiences.html">Experiences</a>
+                <a class="nav-link" href="gallery.html">Gallery</a>
+                <a class="nav-link" href="journal.html">Journal</a>
+                <a class="nav-link" href="contact.html">Contact</a>
+                <a class="nav-link" href="https://github.com/jawadiftikhar-dev/sorelle-24-restaurant-theme" target="_blank" rel="noopener">Download this theme</a>
+                <a class="btn btn-primary mt-2" href="reserve.html">Reserve a Seat</a>
+            </div>
+        </div>
+    </div>
+
+    <main id="main">
+
+        <!-- Page hero -->
+        <header class="page-hero bg-sand">
+            <div class="container">
+                <nav class="crumbs" aria-label="Breadcrumb">
+                    <ol>
+                        <li><a href="index.html">Home</a></li>
+                        <li><span aria-current="page">Menu</span></li>
+                    </ol>
+                </nav>
+                <div class="row align-items-end g-4">
+                    <div class="col-lg-8">
+                        <span class="eyebrow">The Table</span>
+                        <h1>What the season is saying.</h1>
+                        <p class="lead-muted">
+                            One fourteen-course journey, written each morning after the market.
+                            Plates are also served à la carte at the marble bar.
+                        </p>
+                    </div>
+                    <div class="col-lg-4">
+                        <div class="page-hero-aside">
+                            <div class="page-hero-meta">
+                                <div><span>Menu</span><strong>Winter 2026</strong></div>
+                                <div><span>Courses</span><strong>14</strong></div>
+                                <div><span>Service</span><strong>Tue–Sat</strong></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Tasting journey -->
+        <section class="section" id="tasting">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-6 mb-4 mb-lg-0 reveal">
+                        <img src="./assets/images/photo-1414235077428-338989a2e8c0-w900.jpg"
+                            class="rounded-4 shadow-lg w-100" style="aspect-ratio: 4/3; object-fit: cover"
+                            alt="The dining room set for the evening service" loading="lazy" decoding="async" />
+                    </div>
+                    <div class="col-lg-6 reveal">
+                        <span class="eyebrow">The Tasting Journey</span>
+                        <h2 class="h-title">Fourteen courses, one conversation.</h2>
+                        <p class="lead-muted mt-3">
+                            Everyone is seated at once. The menu moves from the garden to the sea
+                            to the fire, and finishes with cheese and sweet. It takes about three
+                            hours - there is no clock on the wall.
+                        </p>
+                        <p class="text-muted">
+                            The tasting menu is €295 per guest. Wine pairings, a non-alcoholic
+                            flow, and the chef's table can be added when you reserve.
+                        </p>
+                        <div class="d-flex flex-wrap gap-3 mt-4">
+                            <a href="reserve.html" class="btn btn-primary">Reserve the tasting</a>
+                            <a href="experiences.html" class="btn btn-outline">Compare experiences</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Menu acts -->
+        <section class="section bg-sand" id="menu">
+            <div class="container">
+                <div class="section-head-row">
+                    <div class="section-head">
+                        <span class="eyebrow">Winter 2026</span>
+                        <h2 class="serif display-6 mt-2 mb-0">The menu, act by act.</h2>
+                    </div>
+                    <div class="filter-bar" role="group" aria-label="Filter the menu">
+                        <button type="button" class="filter-pill js-menu-filter" data-filter="all"
+                            aria-pressed="true">All</button>
+                        <button type="button" class="filter-pill js-menu-filter" data-filter="opening"
+                            aria-pressed="false">Opening</button>
+                        <button type="button" class="filter-pill js-menu-filter" data-filter="sea"
+                            aria-pressed="false">From the sea</button>
+                        <button type="button" class="filter-pill js-menu-filter" data-filter="fire"
+                            aria-pressed="false">From the fire</button>
+                        <button type="button" class="filter-pill js-menu-filter" data-filter="sweet"
+                            aria-pressed="false">Sweet</button>
+                        <button type="button" class="filter-pill js-menu-filter" data-filter="wine"
+                            aria-pressed="false">Wine &amp; bar</button>
+                    </div>
+                </div>
+
+                <div class="row">
+                    <div class="col-lg-10 mx-auto">
+
+                        <!-- Opening -->
+                        <section class="menu-act" data-menu-category="opening" aria-labelledby="act-opening">
+                            <div class="menu-act-head">
+                                <span class="menu-act-num" aria-hidden="true">I</span>
+                                <h2 class="serif fs-2" id="act-opening">Opening</h2>
+                            </div>
+                            <p class="menu-act-note">Small bites from the garden, the sea and the cellar.</p>
+                            <div class="menu-line">
+                                <div>
+                                    <h3>Oyster &amp; apple</h3>
+                                    <p>Gillardeau No. 3, green apple granita, lovage oil.</p>
+                                    <div class="tags"><span class="diet-tag gf">GF</span><span class="diet-tag">Raw</span></div>
+                                </div>
+                                <div class="price">€28</div>
+                            </div>
+                            <div class="menu-line">
+                                <div>
+                                    <h3>Scallop crudo</h3>
+                                    <p>Hand-dived scallop, sea beans, yuzu kosho, brown butter.</p>
+                                    <div class="tags"><span class="diet-tag gf">GF</span></div>
+                                </div>
+                                <div class="price">€52</div>
+                            </div>
+                            <div class="menu-line">
+                                <div>
+                                    <h3>Foie gras torchon</h3>
+                                    <p>Sauternes-cured, quince mostarda, toasted brioche.</p>
+                                    <div class="tags"><span class="diet-tag contains">Contains alcohol</span></div>
+                                </div>
+                                <div class="price">€46</div>
+                            </div>
+                            <div class="menu-line">
+                                <div>
+                                    <h3>Chestnut velouté</h3>
+                                    <p>Roasted chestnut, smoked cream, black truffle.</p>
+                                    <div class="tags"><span class="diet-tag veg">Vegetarian</span><span class="diet-tag gf">GF</span></div>
+                                </div>
+                                <div class="price">€24</div>
+                            </div>
+                        </section>
+
+                        <!-- From the sea -->
+                        <section class="menu-act" data-menu-category="sea" aria-labelledby="act-sea">
+                            <div class="menu-act-head">
+                                <span class="menu-act-num" aria-hidden="true">II</span>
+                                <h2 class="serif fs-2" id="act-sea">From the sea</h2>
+                            </div>
+                            <p class="menu-act-note">Line-caught, day-boat fish, and nothing frozen.</p>
+                            <div class="menu-line">
+                                <div>
+                                    <h3>Line-caught turbot</h3>
+                                    <p>Barigoule artichoke, saffron threads, wild lemon thyme.</p>
+                                    <div class="tags"><span class="diet-tag gf">GF</span></div>
+                                </div>
+                                <div class="price">€72</div>
+                            </div>
+                            <div class="menu-line">
+                                <div>
+                                    <h3>Grilled langoustine</h3>
+                                    <p>Vine-cutting grill, shellfish bisque, tarragon.</p>
+                                    <div class="tags"><span class="diet-tag gf">GF</span></div>
+                                </div>
+                                <div class="price">€58</div>
+                            </div>
+                            <div class="menu-line">
+                                <div>
+                                    <h3>Oyster mushroom “coquillage”</h3>
+                                    <p>Grilled oyster mushroom, seaweed butter, lemon.</p>
+                                    <div class="tags"><span class="diet-tag veg">Vegetarian</span></div>
+                                </div>
+                                <div class="price">€36</div>
+                            </div>
+                        </section>
+
+                        <!-- From the fire -->
+                        <section class="menu-act" data-menu-category="fire" aria-labelledby="act-fire">
+                            <div class="menu-act-head">
+                                <span class="menu-act-num" aria-hidden="true">III</span>
+                                <h2 class="serif fs-2" id="act-fire">From the fire</h2>
+                            </div>
+                            <p class="menu-act-note">Wood-fired mains, aged in-house and carved at the pass.</p>
+                            <div class="menu-line">
+                                <div>
+                                    <h3>Aged Bresse chicken</h3>
+                                    <p>Fontainebleau morels, vin jaune broth, tarragon.</p>
+                                    <div class="tags"><span class="diet-tag gf">GF</span></div>
+                                </div>
+                                <div class="price">€64</div>
+                            </div>
+                            <div class="menu-line">
+                                <div>
+                                    <h3>Venison loin</h3>
+                                    <p>Cracked juniper, roasted beet, celeriac reduction.</p>
+                                    <div class="tags"><span class="diet-tag gf">GF</span></div>
+                                </div>
+                                <div class="price">€58</div>
+                            </div>
+                            <div class="menu-line">
+                                <div>
+                                    <h3>42-month Comté</h3>
+                                    <p>Buckwheat honey, black winter truffle.</p>
+                                    <div class="tags"><span class="diet-tag veg">Vegetarian</span><span class="diet-tag gf">GF</span></div>
+                                </div>
+                                <div class="price">€38</div>
+                            </div>
+                        </section>
+
+                        <!-- Sweet -->
+                        <section class="menu-act" data-menu-category="sweet" aria-labelledby="act-sweet">
+                            <div class="menu-act-head">
+                                <span class="menu-act-num" aria-hidden="true">IV</span>
+                                <h2 class="serif fs-2" id="act-sweet">Sweet &amp; cheese</h2>
+                            </div>
+                            <p class="menu-act-note">Pastry from Élise Laurent, cheese from the cellar.</p>
+                            <div class="menu-line">
+                                <div>
+                                    <h3>Chocolate noir</h3>
+                                    <p>Araguani 72%, black garlic, sea salt flakes.</p>
+                                    <div class="tags"><span class="diet-tag veg">Vegetarian</span></div>
+                                </div>
+                                <div class="price">€26</div>
+                            </div>
+                            <div class="menu-line">
+                                <div>
+                                    <h3>Citrus &amp; bergamot tart</h3>
+                                    <p>Italian meringue, yuzu zest, charred brûlée.</p>
+                                    <div class="tags"><span class="diet-tag veg">Vegetarian</span></div>
+                                </div>
+                                <div class="price">€24</div>
+                            </div>
+                            <div class="menu-line">
+                                <div>
+                                    <h3>Cheese trolley</h3>
+                                    <p>Three ages of Comté, raw Roquefort, pear compote.</p>
+                                    <div class="tags"><span class="diet-tag veg">Vegetarian</span></div>
+                                </div>
+                                <div class="price">€32</div>
+                            </div>
+                        </section>
+
+                        <!-- Wine & bar -->
+                        <section class="menu-act" data-menu-category="wine" aria-labelledby="act-wine">
+                            <div class="menu-act-head">
+                                <span class="menu-act-num" aria-hidden="true">V</span>
+                                <h2 class="serif fs-2" id="act-wine">Wine &amp; bar</h2>
+                            </div>
+                            <p class="menu-act-note">A Jura-led cellar of 870 labels, plus a small marble bar.</p>
+
+                            <div class="wine-group">
+                                <h3 class="h5">Pairings</h3>
+                                <div class="wine-row">
+                                    <div>
+                                        <div class="name">Classic pairing</div>
+                                        <div class="meta">Six glasses, Jura to Burgundy</div>
+                                    </div>
+                                    <div class="price">€165</div>
+                                </div>
+                                <div class="wine-row">
+                                    <div>
+                                        <div class="name">Rare pairing</div>
+                                        <div class="meta">Eight reserve labels from the historical cellar</div>
+                                    </div>
+                                    <div class="price">€245</div>
+                                </div>
+                                <div class="wine-row">
+                                    <div>
+                                        <div class="name">Non-alcoholic flow</div>
+                                        <div class="meta">Six house infusions and ferments</div>
+                                    </div>
+                                    <div class="price">€95</div>
+                                </div>
+                            </div>
+
+                            <div class="wine-group">
+                                <h3 class="h5">By the glass</h3>
+                                <div class="wine-row">
+                                    <div>
+                                        <div class="name">Château-Chalon Vin Jaune</div>
+                                        <div class="meta">Jura, 2016 · oxidative, six years under veil</div>
+                                    </div>
+                                    <div class="price">€68</div>
+                                </div>
+                                <div class="wine-row">
+                                    <div>
+                                        <div class="name">Egon Müller Riesling Auslese</div>
+                                        <div class="meta">Mosel, 2018 · slate, petrol, elegance</div>
+                                    </div>
+                                    <div class="price">€42</div>
+                                </div>
+                                <div class="wine-row">
+                                    <div>
+                                        <div class="name">Arbois Pupillin Chardonnay</div>
+                                        <div class="meta">Jura, 2020 · savagnin edge, citrus</div>
+                                    </div>
+                                    <div class="price">€24</div>
+                                </div>
+                                <div class="wine-row">
+                                    <div>
+                                        <div class="name">DRC Romanée-St-Vivant</div>
+                                        <div class="meta">Burgundy, 2019 · half bottle only</div>
+                                    </div>
+                                    <div class="price">€420</div>
+                                </div>
+                            </div>
+
+                            <div class="wine-group mb-0">
+                                <h3 class="h5">The marble bar</h3>
+                                <div class="wine-row">
+                                    <div>
+                                        <div class="name">Sorelle spritz</div>
+                                        <div class="meta">Gentian, cava, blood orange</div>
+                                    </div>
+                                    <div class="price">€18</div>
+                                </div>
+                                <div class="wine-row">
+                                    <div>
+                                        <div class="name">Clarified oyster martini</div>
+                                        <div class="meta">Gin, dry vermouth, oyster brine</div>
+                                    </div>
+                                    <div class="price">€22</div>
+                                </div>
+                                <div class="wine-row">
+                                    <div>
+                                        <div class="name">House kombucha</div>
+                                        <div class="meta">Garden herbs, non-alcoholic</div>
+                                    </div>
+                                    <div class="price">€12</div>
+                                </div>
+                            </div>
+                        </section>
+
+                        <div class="filter-empty" id="menuEmpty">
+                            <i class="bi bi-egg-fried fs-2 d-block mb-2" aria-hidden="true"></i>
+                            Nothing in this act just now - the menu changes with the season.
+                        </div>
+
+                        <div class="menu-note">
+                            <strong>Dietary notes.</strong> With 48 hours notice we adapt the menu
+                            for vegetarian, pescatarian, gluten-free, and most common allergies.
+                            Prices include service. A €150 per-person fee applies to
+                            cancellations within 48 hours.
+                            <a href="contact.html#faq" class="text-sage">More questions?</a>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <section class="section-sm">
+            <div class="container">
+                <div class="cta-band">
+                    <div>
+                        <span class="eyebrow">Reservations</span>
+                        <h2>Twenty-eight seats. One table waiting.</h2>
+                        <p>Bookings open 90 days in advance. The tasting menu is served Tuesday to Saturday.</p>
+                    </div>
+                    <a href="reserve.html" class="btn btn-primary btn-lg">Reserve your seat</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-5 text-start">
+                    <a class="footer-brand d-inline-block mb-3" href="index.html">SORELLE 24</a>
+                    <p style="max-width: 38ch; opacity: 0.75">
+                        A modern French tasting atelier in the heart of Paris. 28 seats,
+                        three Michelin stars, reservations essential.
+                    </p>
+                    <div class="d-flex gap-3 mt-4">
+                        <a href="https://www.instagram.com/" target="_blank" rel="noopener" class="fs-5"
+                            aria-label="SORELLE 24 on Instagram"><i class="bi bi-instagram" aria-hidden="true"></i></a>
+                        <a href="https://www.tiktok.com/" target="_blank" rel="noopener" class="fs-5"
+                            aria-label="SORELLE 24 on TikTok"><i class="bi bi-tiktok" aria-hidden="true"></i></a>
+                        <a href="https://www.youtube.com/" target="_blank" rel="noopener" class="fs-5"
+                            aria-label="SORELLE 24 on YouTube"><i class="bi bi-youtube" aria-hidden="true"></i></a>
+                        <a href="https://www.facebook.com/" target="_blank" rel="noopener" class="fs-5"
+                            aria-label="SORELLE 24 on Facebook"><i class="bi bi-facebook" aria-hidden="true"></i></a>
+                    </div>
+                    <div class="mt-4">
+                        <a class="footer-download" href="https://github.com/jawadiftikhar-dev/sorelle-24-restaurant-theme" target="_blank" rel="noopener">
+                            <i class="bi bi-github" aria-hidden="true"></i> Download this theme
+                        </a>
+                        <div class="footer-hours mt-2">Free &amp; open source - HTML, CSS, Bootstrap 5.</div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3 col-lg-2 text-start">
+                    <h2 class="footer-heading">Explore</h2>
+                    <ul>
+                        <li><a href="menu.html">Menu</a></li>
+                        <li><a href="experiences.html">Experiences</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="journal.html">Journal</a></li>
+                        <li><a href="about.html">About</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 col-md-3 col-lg-2 text-start">
+                    <h2 class="footer-heading">Visit</h2>
+                    <ul>
+                        <li><a href="reserve.html">Reservations</a></li>
+                        <li><a href="experiences.html#private-dining">Private events</a></li>
+                        <li><a href="experiences.html#gift-cards">Gift cards</a></li>
+                        <li><a href="about.html#careers">Careers</a></li>
+                        <li><a href="about.html#press">Press</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-6 col-lg-3 text-start">
+                    <h2 class="footer-heading">Contact</h2>
+                    <ul>
+                        <li><a href="contact.html">28 Rue des Archives<br />75004 Paris, France</a></li>
+                        <li><a href="tel:+33142782900">+33 1 42 78 29 00</a></li>
+                        <li><a href="mailto:table@sorelle24.fr">table@sorelle24.fr</a></li>
+                        <li class="footer-hours">TUE–SAT • 19:00–23:30</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom d-flex flex-wrap justify-content-between gap-3">
+                <div>© <span data-year>2026</span> <a href="index.html" style="color: var(--gold-2);">SORELLE 24</a>.
+                    Built by <a href="https://www.jawadiftikhar.com/" target="_blank" rel="noopener"
+                        style="color: var(--gold-2);">Jawad Iftikhar</a>.
+                </div>
+                <div class="d-flex flex-wrap gap-4">
+                    <a href="privacy.html">Privacy</a>
+                    <a href="terms.html">Terms</a>
+                    <a href="accessibility.html">Accessibility</a>
+                    <a href="https://www.jawadiftikhar.com/projects/sorelle-24-theme" target="_blank"
+                        rel="noopener">Theme</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Reserve (Mobile Only) -->
+    <a href="reserve.html" class="fab"><i class="bi bi-calendar-check" aria-hidden="true"></i> Reserve a Seat</a>
+
+    <!-- Back to Top Button -->
+    <button id="toTop" class="btn rounded-circle position-fixed shadow-lg back-to-top" type="button"
+        aria-label="Back to top">
+        <i class="bi bi-arrow-up" aria-hidden="true"></i>
+    </button>
+
+    <!-- Cart Offcanvas -->
+    <div class="offcanvas offcanvas-end" id="cartOffcanvas" tabindex="-1" aria-labelledby="cartOffcanvasTitle">
+        <div class="offcanvas-header border-bottom">
+            <h2 class="offcanvas-title serif fs-4" id="cartOffcanvasTitle">Your Selections</h2>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body" id="cartOffcanvasBody"></div>
+        <div class="offcanvas-footer p-4 border-top" id="cartOffcanvasFooter" style="display: none">
+            <div class="d-flex justify-content-between mb-3">
+                <span>Estimated total</span>
+                <span class="serif fs-4 text-sage" id="cartTotal"></span>
+            </div>
+            <a href="reserve.html" class="btn btn-primary w-100">Continue to Reservation</a>
+        </div>
+    </div>
+
+    <!-- Search Offcanvas -->
+    <div class="offcanvas offcanvas-top" id="searchOffcanvas" tabindex="-1" aria-labelledby="searchTitle">
+        <div class="container py-5">
+            <h2 class="visually-hidden" id="searchTitle">Search SORELLE 24</h2>
+            <div class="d-flex align-items-center gap-3">
+                <i class="bi bi-search fs-4" aria-hidden="true"></i>
+                <label for="searchInput" class="visually-hidden">Search dishes, pages and wine</label>
+                <input type="search" class="form-control form-control-lg border-0 bg-transparent"
+                    placeholder="Search dishes, pages, wine…" id="searchInput" autocomplete="off" />
+                <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close search"></button>
+            </div>
+            <div class="mt-3 text-muted small" id="searchHint">
+                Try “truffle”, “wine” or “reserve”.
+            </div>
+            <div id="searchResults" class="search-results mt-3" aria-live="polite"></div>
+        </div>
+    </div>
+
+    <script src="./assets/vendor/bootstrap/bootstrap.bundle.min.js" defer></script>
+    <script src="./scripts/main.js" defer></script>
+    <script src="./scripts/pages.js" defer></script>
+
+</body>
+
+</html>

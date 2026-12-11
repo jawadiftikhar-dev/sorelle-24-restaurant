@@ -1,0 +1,536 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Reservations | SORELLE 24 Paris</title>
+    <meta name="description"
+        content="Reserve a seat at SORELLE 24 in Paris. Bookings open 90 days in advance for the fourteen-course tasting menu, served Tuesday to Saturday. Policies and table preferences." />
+    <link rel="canonical" href="https://jawadiftikhar-dev.github.io/sorelle-24-restaurant-theme/reserve.html" />
+    <meta name="theme-color" content="#f8f5f1" />
+    <meta name="robots" content="index, follow" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="SORELLE 24" />
+    <meta property="og:title" content="Reservations | SORELLE 24 Paris" />
+    <meta property="og:description"
+        content="Bookings open 90 days in advance. Twenty-eight seats, one tasting menu, Tuesday to Saturday." />
+    <meta property="og:url" content="https://jawadiftikhar-dev.github.io/sorelle-24-restaurant-theme/reserve.html" />
+    <meta property="og:image"
+        content="https://jawadiftikhar-dev.github.io/sorelle-24-restaurant-theme/assets/images/photo-1414235077428-338989a2e8c0-w1200.jpg" />
+    <meta property="og:image:alt" content="The dining room at SORELLE 24" />
+    <meta property="og:locale" content="en_US" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Reservations | SORELLE 24 Paris" />
+    <meta name="twitter:description" content="Book a seat at the twenty-eight-seat tasting house." />
+    <meta name="twitter:image"
+        content="https://jawadiftikhar-dev.github.io/sorelle-24-restaurant-theme/assets/images/photo-1414235077428-338989a2e8c0-w1200.jpg" />
+
+    <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
+    <link rel="manifest" href="./site.webmanifest" />
+
+    <link href="./assets/vendor/bootstrap/bootstrap.min.css" rel="stylesheet" />
+    <link href="./assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet" />
+
+    <link rel="preload" href="./assets/fonts/instrument-sans-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="./assets/fonts/playfair-display-500-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="./styles/fonts.css">
+    <link rel="stylesheet" href="./styles/design-system.css">
+    <link rel="stylesheet" href="./styles/global.css">
+    <link rel="stylesheet" href="./styles/main.css">
+    <link rel="stylesheet" href="./styles/pages.css">
+    <link rel="stylesheet" href="./styles/responsive.css">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "name": "Reservations - SORELLE 24",
+      "url": "https://jawadiftikhar-dev.github.io/sorelle-24-restaurant-theme/reserve.html",
+      "description": "Book a table at SORELLE 24, a 28-seat tasting house in Paris.",
+      "potentialAction": {
+        "@type": "ReserveAction",
+        "target": {
+          "@type": "EntryPoint",
+          "urlTemplate": "https://jawadiftikhar-dev.github.io/sorelle-24-restaurant-theme/reserve.html",
+          "actionPlatform": ["http://schema.org/DesktopWebPlatform", "http://schema.org/MobileWebPlatform"]
+        },
+        "result": { "@type": "FoodEstablishmentReservation", "name": "Table reservation" }
+      }
+    }
+    </script>
+</head>
+
+<body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <!-- Topbar -->
+    <div class="topbar py-2 small">
+        <div class="container d-flex justify-content-between align-items-center gap-3">
+            <div>
+                <a href="contact.html">28 Rue des Archives, Paris</a> •
+                <a href="tel:+33142782900">+33 1 42 78 29 00</a>
+            </div>
+            <div class="d-none d-md-block">TUE–SAT • 19:00–23:30</div>
+        </div>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-xl sticky-top" id="navbar" aria-label="Primary">
+        <div class="container">
+            <a class="nav-brand" href="index.html">SORELLE 24 <span>PARIS</span></a>
+
+            <div class="d-flex align-items-center gap-2 gap-lg-3">
+                <div class="d-none d-xl-flex gap-1 align-items-center">
+                    <a class="nav-link" href="about.html">About</a>
+                    <a class="nav-link" href="menu.html">Menu</a>
+                    <a class="nav-link" href="experiences.html">Experiences</a>
+                    <a class="nav-link" href="gallery.html">Gallery</a>
+                    <a class="nav-link" href="journal.html">Journal</a>
+                    <a class="nav-link" href="contact.html">Contact</a>
+                    <a class="nav-link" href="https://github.com/jawadiftikhar-dev/sorelle-24-restaurant-theme" target="_blank" rel="noopener">Download</a>
+                </div>
+
+                <button class="cart-btn" type="button" data-bs-toggle="offcanvas" data-bs-target="#cartOffcanvas"
+                    aria-controls="cartOffcanvas" aria-label="Open your selections">
+                    <i class="bi bi-bag" aria-hidden="true"></i>
+                    <span class="cart-badge" id="cartBadge" aria-hidden="true">0</span>
+                </button>
+
+                <button class="btn btn-outline nav-icon-btn" type="button" data-bs-toggle="offcanvas"
+                    data-bs-target="#searchOffcanvas" aria-controls="searchOffcanvas" aria-label="Search the site">
+                    <i class="bi bi-search" aria-hidden="true"></i>
+                </button>
+
+                <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu"
+                    aria-controls="navMenu" aria-expanded="false" aria-label="Open navigation menu">
+                    <i class="bi bi-list fs-2" aria-hidden="true"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="collapse navbar-collapse" id="navMenu">
+        <div class="container d-xl-none py-3 bg-white border-top">
+            <div class="d-flex flex-column gap-2">
+                <a class="nav-link" href="about.html">About</a>
+                <a class="nav-link" href="menu.html">Menu</a>
+                <a class="nav-link" href="experiences.html">Experiences</a>
+                <a class="nav-link" href="gallery.html">Gallery</a>
+                <a class="nav-link" href="journal.html">Journal</a>
+                <a class="nav-link" href="contact.html">Contact</a>
+                <a class="nav-link" href="https://github.com/jawadiftikhar-dev/sorelle-24-restaurant-theme" target="_blank" rel="noopener">Download this theme</a>
+                <a class="btn btn-primary mt-2" href="reserve.html">Reserve a Seat</a>
+            </div>
+        </div>
+    </div>
+
+    <main id="main">
+
+        <!-- Page hero -->
+        <header class="page-hero bg-sand">
+            <div class="container">
+                <nav class="crumbs" aria-label="Breadcrumb">
+                    <ol>
+                        <li><a href="index.html">Home</a></li>
+                        <li><span aria-current="page">Reserve</span></li>
+                    </ol>
+                </nav>
+                <div class="row align-items-end g-4">
+                    <div class="col-lg-8">
+                        <span class="eyebrow">Reservations</span>
+                        <h1>Book your seat.</h1>
+                        <p class="lead-muted">
+                            We release slots 90 days in advance. Review your selected
+                            packages and dishes below - if the bag is empty, choose
+                            experiences or plates from the menu first.
+                        </p>
+                    </div>
+                    <div class="col-lg-4">
+                        <div class="page-hero-aside">
+                            <div class="page-hero-meta">
+                                <div><span>Service</span><strong>Tue–Sat</strong></div>
+                                <div><span>Seatings</span><strong>19:00–21:00</strong></div>
+                                <div><span>Phone</span><strong>+33 1 42 78 29 00</strong></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Reservation -->
+        <section class="section" id="reserve">
+            <div class="container">
+                <div class="row">
+                    <!-- Left: receipt & policies -->
+                    <div class="col-lg-5 mb-4">
+                        <div class="reserve-aside">
+                            <span class="eyebrow">Your Selection</span>
+                            <h2 class="serif fs-2 mt-2 mb-3">This evening, so far.</h2>
+                            <p class="text-muted">
+                                Add dishes or experiences from the menu and they will appear
+                                here, linked to your request.
+                            </p>
+
+                            <div class="receipt-booking-panel mt-4">
+                                <div class="receipt-header">
+                                    <h3 class="serif text-sage mb-1 fs-5">
+                                        <i class="bi bi-receipt me-2" aria-hidden="true"></i>Selection Summary
+                                    </h3>
+                                    <span class="text-muted small">Sorelle 24 Paris • Table Booking</span>
+                                </div>
+
+                                <div id="reserveCartPreview">
+                                    <div id="reserveCartEmpty" class="text-muted text-center py-4">
+                                        <i class="bi bi-bag-plus fs-3 d-block mb-2 text-muted"
+                                            aria-hidden="true"></i>
+                                        Your dining bag is currently empty.<br />Add dishes or
+                                        experiences to link them.
+                                    </div>
+                                    <div id="reserveCartContent" style="display: none">
+                                        <!-- Inline items loop from JS -->
+                                    </div>
+                                </div>
+                            </div>
+
+                            <ul class="policy-list mt-4">
+                                <li>
+                                    <i class="bi bi-clock-history" aria-hidden="true"></i>
+                                    <div><strong>Cancellations</strong>48 hours - €150 per person. No-shows are charged the full menu.</div>
+                                </li>
+                                <li>
+                                    <i class="bi bi-people" aria-hidden="true"></i>
+                                    <div><strong>Groups of 6+</strong>Please write to events@sorelle24.fr and we will arrange the room.</div>
+                                </li>
+                                <li>
+                                    <i class="bi bi-wheelchair" aria-hidden="true"></i>
+                                    <div><strong>Accessibility</strong>Step-free entrance and lift access. Tell us when booking.</div>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Right: form -->
+                    <div class="col-lg-7">
+                        <form id="reserveForm" class="reserve-form" novalidate>
+                            <h2 class="serif fs-3 mb-4">Request a table</h2>
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <label class="form-label" for="reserveName">Full Name</label>
+                                    <input type="text" class="form-control" id="reserveName" name="name"
+                                        placeholder="e.g. Amélie Durand" autocomplete="name" required />
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label class="form-label" for="reserveEmail">Email</label>
+                                    <input type="email" class="form-control" id="reserveEmail" name="email"
+                                        placeholder="you@example.com" autocomplete="email" required />
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label class="form-label" for="reservePhone">Phone</label>
+                                    <input type="tel" class="form-control" id="reservePhone" name="phone"
+                                        placeholder="+33 6 12 34 56 78" autocomplete="tel" required />
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label class="form-label" for="reserveGuests">Number of Guests</label>
+                                    <select class="form-select" id="reserveGuests" name="guests" required>
+                                        <option value="1">1</option>
+                                        <option value="2" selected>2</option>
+                                        <option value="3">3</option>
+                                        <option value="4">4</option>
+                                        <option value="5">5</option>
+                                    </select>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label class="form-label" for="reserveDate">Date</label>
+                                    <input type="date" class="form-control" id="reserveDate" name="date" required />
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label class="form-label" for="reserveTime">Preferred Time</label>
+                                    <select class="form-select" id="reserveTime" name="time" required>
+                                        <option>19:00</option>
+                                        <option>19:30</option>
+                                        <option>20:00</option>
+                                        <option>20:30</option>
+                                        <option>21:00</option>
+                                    </select>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label class="form-label" for="reserveOccasion">Occasion (optional)</label>
+                                    <select class="form-select" id="reserveOccasion" name="occasion">
+                                        <option value="">Just dinner</option>
+                                        <option>Birthday</option>
+                                        <option>Anniversary</option>
+                                        <option>Business</option>
+                                        <option>Other celebration</option>
+                                    </select>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label class="form-label" for="reserveExperience">Experience</label>
+                                    <select class="form-select" id="reserveExperience" name="experience">
+                                        <option>Classic tasting</option>
+                                        <option>Extended tasting</option>
+                                        <option>Chef’s table</option>
+                                        <option>À la carte at the bar</option>
+                                    </select>
+                                </div>
+
+                                <!-- Table preference -->
+                                <div class="col-12 mb-3">
+                                    <span class="form-label d-block" id="tableLabel">Select Table Preference</span>
+                                    <div class="form-table-grid" id="tableSelector" role="group"
+                                        aria-labelledby="tableLabel">
+                                        <button type="button" class="table-option active" data-table="window"
+                                            aria-pressed="true">
+                                            <span class="fw-semibold small d-block">
+                                                <i class="bi bi-window me-1" aria-hidden="true"></i> Window Table
+                                            </span>
+                                            <span class="d-block"
+                                                style="font-size: 0.75rem; color: var(--muted); margin-top: 2px;">
+                                                Aesthetic natural light
+                                            </span>
+                                        </button>
+                                        <button type="button" class="table-option" data-table="center"
+                                            aria-pressed="false">
+                                            <span class="fw-semibold small d-block">
+                                                <i class="bi bi-people me-1" aria-hidden="true"></i> Central Table
+                                            </span>
+                                            <span class="d-block"
+                                                style="font-size: 0.75rem; color: var(--muted); margin-top: 2px;">
+                                                Communal warm energy
+                                            </span>
+                                        </button>
+                                        <button type="button" class="table-option" data-table="chefs"
+                                            aria-pressed="false">
+                                            <span class="fw-semibold small text-sage d-block">
+                                                <i class="bi bi-star-fill me-1" aria-hidden="true"></i> Chef's Table
+                                            </span>
+                                            <span class="d-block"
+                                                style="font-size: 0.75rem; color: var(--muted); margin-top: 2px;">
+                                                +€75 • Direct kitchen views
+                                            </span>
+                                        </button>
+                                    </div>
+                                </div>
+
+                                <div class="col-12 mb-3">
+                                    <label class="form-label" for="reserveNotes">Special Requests &amp; Precise Food
+                                        Allergies</label>
+                                    <textarea class="form-control" id="reserveNotes" name="notes" rows="3"
+                                        placeholder="Please specify if you require gluten-free, vegetarian, or have other precise health adjustments…"></textarea>
+                                </div>
+
+                                <div class="col-12 mt-2">
+                                    <button type="submit" class="btn btn-primary w-100 py-3">
+                                        Send Reservation Request
+                                    </button>
+                                    <div class="text-center small text-muted mt-2">
+                                        Our booking desk responds within 90 minutes.
+                                    </div>
+                                    <div id="reserveStatus" class="form-status" role="status" aria-live="polite"></div>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- What to expect -->
+        <section class="section bg-sand" id="what-to-expect">
+            <div class="container">
+                <div class="section-head center mb-5">
+                    <span class="eyebrow">Before You Arrive</span>
+                    <h2 class="serif display-6 mt-2">What happens after you send the form.</h2>
+                </div>
+                <div class="row">
+                    <div class="col-md-6 col-lg-3 mb-4">
+                        <div class="step">
+                            <div class="ring"><i class="bi bi-envelope-paper" aria-hidden="true"></i><span class="num"
+                                    aria-hidden="true">1</span></div>
+                            <h3 class="h5">Request</h3>
+                            <p class="text-muted small mb-0">We check the room and your preferences against the evening.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-3 mb-4">
+                        <div class="step">
+                            <div class="ring"><i class="bi bi-check2-circle" aria-hidden="true"></i><span class="num"
+                                    aria-hidden="true">2</span></div>
+                            <h3 class="h5">Confirmation</h3>
+                            <p class="text-muted small mb-0">You receive a written confirmation and a card guarantee link.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-3 mb-4">
+                        <div class="step">
+                            <div class="ring"><i class="bi bi-door-open" aria-hidden="true"></i><span class="num"
+                                    aria-hidden="true">3</span></div>
+                            <h3 class="h5">Arrival</h3>
+                            <p class="text-muted small mb-0">Doors open at 19:00. The room is yours until the last course.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-3 mb-4">
+                        <div class="step">
+                            <div class="ring"><i class="bi bi-cup-hot" aria-hidden="true"></i><span class="num"
+                                    aria-hidden="true">4</span></div>
+                            <h3 class="h5">After</h3>
+                            <p class="text-muted small mb-0">Coffee in the salon, or a cab called before you ask.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ -->
+        <section class="section" id="faq">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-4 text-start">
+                        <span class="eyebrow">Questions</span>
+                        <h2 class="serif display-6 mt-2">Everything you need to know.</h2>
+                        <p class="text-muted">More answers on the <a href="contact.html#faq" class="text-sage">contact
+                                page</a>.</p>
+                    </div>
+                    <div class="col-lg-8">
+                        <div id="faqContainer">
+                            <!-- JS populated -->
+                            <noscript>
+                                <p class="text-muted">The FAQ accordion needs JavaScript.
+                                    <a href="contact.html#faq" class="text-sage">Read the full FAQ</a> on the contact page.
+                                </p>
+                            </noscript>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-5 text-start">
+                    <a class="footer-brand d-inline-block mb-3" href="index.html">SORELLE 24</a>
+                    <p style="max-width: 38ch; opacity: 0.75">
+                        A modern French tasting atelier in the heart of Paris. 28 seats,
+                        three Michelin stars, reservations essential.
+                    </p>
+                    <div class="d-flex gap-3 mt-4">
+                        <a href="https://www.instagram.com/" target="_blank" rel="noopener" class="fs-5"
+                            aria-label="SORELLE 24 on Instagram"><i class="bi bi-instagram" aria-hidden="true"></i></a>
+                        <a href="https://www.tiktok.com/" target="_blank" rel="noopener" class="fs-5"
+                            aria-label="SORELLE 24 on TikTok"><i class="bi bi-tiktok" aria-hidden="true"></i></a>
+                        <a href="https://www.youtube.com/" target="_blank" rel="noopener" class="fs-5"
+                            aria-label="SORELLE 24 on YouTube"><i class="bi bi-youtube" aria-hidden="true"></i></a>
+                        <a href="https://www.facebook.com/" target="_blank" rel="noopener" class="fs-5"
+                            aria-label="SORELLE 24 on Facebook"><i class="bi bi-facebook" aria-hidden="true"></i></a>
+                    </div>
+                    <div class="mt-4">
+                        <a class="footer-download" href="https://github.com/jawadiftikhar-dev/sorelle-24-restaurant-theme" target="_blank" rel="noopener">
+                            <i class="bi bi-github" aria-hidden="true"></i> Download this theme
+                        </a>
+                        <div class="footer-hours mt-2">Free &amp; open source - HTML, CSS, Bootstrap 5.</div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3 col-lg-2 text-start">
+                    <h2 class="footer-heading">Explore</h2>
+                    <ul>
+                        <li><a href="menu.html">Menu</a></li>
+                        <li><a href="experiences.html">Experiences</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="journal.html">Journal</a></li>
+                        <li><a href="about.html">About</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 col-md-3 col-lg-2 text-start">
+                    <h2 class="footer-heading">Visit</h2>
+                    <ul>
+                        <li><a href="reserve.html">Reservations</a></li>
+                        <li><a href="experiences.html#private-dining">Private events</a></li>
+                        <li><a href="experiences.html#gift-cards">Gift cards</a></li>
+                        <li><a href="about.html#careers">Careers</a></li>
+                        <li><a href="about.html#press">Press</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-6 col-lg-3 text-start">
+                    <h2 class="footer-heading">Contact</h2>
+                    <ul>
+                        <li><a href="contact.html">28 Rue des Archives<br />75004 Paris, France</a></li>
+                        <li><a href="tel:+33142782900">+33 1 42 78 29 00</a></li>
+                        <li><a href="mailto:table@sorelle24.fr">table@sorelle24.fr</a></li>
+                        <li class="footer-hours">TUE–SAT • 19:00–23:30</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom d-flex flex-wrap justify-content-between gap-3">
+                <div>© <span data-year>2026</span> <a href="index.html" style="color: var(--gold-2);">SORELLE 24</a>.
+                    Built by <a href="https://www.jawadiftikhar.com/" target="_blank" rel="noopener"
+                        style="color: var(--gold-2);">Jawad Iftikhar</a>.
+                </div>
+                <div class="d-flex flex-wrap gap-4">
+                    <a href="privacy.html">Privacy</a>
+                    <a href="terms.html">Terms</a>
+                    <a href="accessibility.html">Accessibility</a>
+                    <a href="https://www.jawadiftikhar.com/projects/sorelle-24-theme" target="_blank"
+                        rel="noopener">Theme</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Reserve (Mobile Only) -->
+    <a href="reserve.html" class="fab"><i class="bi bi-calendar-check" aria-hidden="true"></i> Reserve a Seat</a>
+
+    <!-- Back to Top Button -->
+    <button id="toTop" class="btn rounded-circle position-fixed shadow-lg back-to-top" type="button"
+        aria-label="Back to top">
+        <i class="bi bi-arrow-up" aria-hidden="true"></i>
+    </button>
+
+    <!-- Cart Offcanvas -->
+    <div class="offcanvas offcanvas-end" id="cartOffcanvas" tabindex="-1" aria-labelledby="cartOffcanvasTitle">
+        <div class="offcanvas-header border-bottom">
+            <h2 class="offcanvas-title serif fs-4" id="cartOffcanvasTitle">Your Selections</h2>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body" id="cartOffcanvasBody"></div>
+        <div class="offcanvas-footer p-4 border-top" id="cartOffcanvasFooter" style="display: none">
+            <div class="d-flex justify-content-between mb-3">
+                <span>Estimated total</span>
+                <span class="serif fs-4 text-sage" id="cartTotal"></span>
+            </div>
+            <a href="reserve.html" class="btn btn-primary w-100">Continue to Reservation</a>
+        </div>
+    </div>
+
+    <!-- Search Offcanvas -->
+    <div class="offcanvas offcanvas-top" id="searchOffcanvas" tabindex="-1" aria-labelledby="searchTitle">
+        <div class="container py-5">
+            <h2 class="visually-hidden" id="searchTitle">Search SORELLE 24</h2>
+            <div class="d-flex align-items-center gap-3">
+                <i class="bi bi-search fs-4" aria-hidden="true"></i>
+                <label for="searchInput" class="visually-hidden">Search dishes, pages and wine</label>
+                <input type="search" class="form-control form-control-lg border-0 bg-transparent"
+                    placeholder="Search dishes, pages, wine…" id="searchInput" autocomplete="off" />
+                <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close search"></button>
+            </div>
+            <div class="mt-3 text-muted small" id="searchHint">
+                Try “truffle”, “wine” or “reserve”.
+            </div>
+            <div id="searchResults" class="search-results mt-3" aria-live="polite"></div>
+        </div>
+    </div>
+
+    <script src="./assets/vendor/bootstrap/bootstrap.bundle.min.js" defer></script>
+    <script src="./scripts/main.js" defer></script>
+    <script src="./scripts/pages.js" defer></script>
+
+</body>
+
+</html>

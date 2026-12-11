@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Page Not Found | SORELLE 24 Paris</title>
+    <meta name="description" content="This page is not on the menu. Return to SORELLE 24, browse the menu, or reserve a seat." />
+    <meta name="robots" content="noindex, follow" />
+    <meta name="theme-color" content="#f8f5f1" />
+
+    <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
+    <link rel="manifest" href="./site.webmanifest" />
+
+    <link href="./assets/vendor/bootstrap/bootstrap.min.css" rel="stylesheet" />
+    <link href="./assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet" />
+
+    <link rel="preload" href="./assets/fonts/instrument-sans-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="./assets/fonts/playfair-display-500-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="./styles/fonts.css">
+    <link rel="stylesheet" href="./styles/design-system.css">
+    <link rel="stylesheet" href="./styles/global.css">
+    <link rel="stylesheet" href="./styles/main.css">
+    <link rel="stylesheet" href="./styles/pages.css">
+    <link rel="stylesheet" href="./styles/responsive.css">
+</head>
+
+<body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <!-- Topbar -->
+    <div class="topbar py-2 small">
+        <div class="container d-flex justify-content-between align-items-center gap-3">
+            <div>
+                <a href="contact.html">28 Rue des Archives, Paris</a> •
+                <a href="tel:+33142782900">+33 1 42 78 29 00</a>
+            </div>
+            <div class="d-none d-md-block">TUE–SAT • 19:00–23:30</div>
+        </div>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-xl sticky-top" id="navbar" aria-label="Primary">
+        <div class="container">
+            <a class="nav-brand" href="index.html">SORELLE 24 <span>PARIS</span></a>
+
+            <div class="d-flex align-items-center gap-2 gap-lg-3">
+                <div class="d-none d-xl-flex gap-1 align-items-center">
+                    <a class="nav-link" href="about.html">About</a>
+                    <a class="nav-link" href="menu.html">Menu</a>
+                    <a class="nav-link" href="experiences.html">Experiences</a>
+                    <a class="nav-link" href="gallery.html">Gallery</a>
+                    <a class="nav-link" href="journal.html">Journal</a>
+                    <a class="nav-link" href="contact.html">Contact</a>
+                    <a class="nav-link" href="https://github.com/jawadiftikhar-dev/sorelle-24-restaurant-theme" target="_blank" rel="noopener">Download</a>
+                </div>
+
+                <button class="cart-btn" type="button" data-bs-toggle="offcanvas" data-bs-target="#cartOffcanvas"
+                    aria-controls="cartOffcanvas" aria-label="Open your selections">
+                    <i class="bi bi-bag" aria-hidden="true"></i>
+                    <span class="cart-badge" id="cartBadge" aria-hidden="true">0</span>
+                </button>
+
+                <button class="btn btn-outline nav-icon-btn" type="button" data-bs-toggle="offcanvas"
+                    data-bs-target="#searchOffcanvas" aria-controls="searchOffcanvas" aria-label="Search the site">
+                    <i class="bi bi-search" aria-hidden="true"></i>
+                </button>
+
+                <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu"
+                    aria-controls="navMenu" aria-expanded="false" aria-label="Open navigation menu">
+                    <i class="bi bi-list fs-2" aria-hidden="true"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="collapse navbar-collapse" id="navMenu">
+        <div class="container d-xl-none py-3 bg-white border-top">
+            <div class="d-flex flex-column gap-2">
+                <a class="nav-link" href="about.html">About</a>
+                <a class="nav-link" href="menu.html">Menu</a>
+                <a class="nav-link" href="experiences.html">Experiences</a>
+                <a class="nav-link" href="gallery.html">Gallery</a>
+                <a class="nav-link" href="journal.html">Journal</a>
+                <a class="nav-link" href="contact.html">Contact</a>
+                <a class="nav-link" href="https://github.com/jawadiftikhar-dev/sorelle-24-restaurant-theme" target="_blank" rel="noopener">Download this theme</a>
+                <a class="btn btn-primary mt-2" href="reserve.html">Reserve a Seat</a>
+            </div>
+        </div>
+    </div>
+
+    <main id="main">
+        <section class="notfound">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-6">
+                        <p class="code" aria-hidden="true">404</p>
+                        <h1>This table doesn’t exist.</h1>
+                        <p class="lead-muted mt-3">
+                            The page you asked for is not on the menu - it may have moved,
+                            or the link may have been written by hand after a long service.
+                        </p>
+                        <div class="quick-links mt-4">
+                            <a href="index.html" class="btn btn-primary">Back to the house</a>
+                            <a href="menu.html" class="btn btn-outline">See the menu</a>
+                            <a href="reserve.html" class="btn btn-ghost">Reserve a seat</a>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 d-none d-lg-block text-end">
+                        <img src="./assets/images/photo-1414235077428-338989a2e8c0-w700.jpg"
+                            class="rounded-4 shadow-lg" style="max-width: 420px; aspect-ratio: 4/5; object-fit: cover"
+                            alt="The dining room at SORELLE 24" loading="lazy" decoding="async" />
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-5 text-start">
+                    <a class="footer-brand d-inline-block mb-3" href="index.html">SORELLE 24</a>
+                    <p style="max-width: 38ch; opacity: 0.75">
+                        A modern French tasting atelier in the heart of Paris. 28 seats,
+                        three Michelin stars, reservations essential.
+                    </p>
+                    <div class="d-flex gap-3 mt-4">
+                        <a href="https://www.instagram.com/" target="_blank" rel="noopener" class="fs-5"
+                            aria-label="SORELLE 24 on Instagram"><i class="bi bi-instagram" aria-hidden="true"></i></a>
+                        <a href="https://www.tiktok.com/" target="_blank" rel="noopener" class="fs-5"
+                            aria-label="SORELLE 24 on TikTok"><i class="bi bi-tiktok" aria-hidden="true"></i></a>
+                        <a href="https://www.youtube.com/" target="_blank" rel="noopener" class="fs-5"
+                            aria-label="SORELLE 24 on YouTube"><i class="bi bi-youtube" aria-hidden="true"></i></a>
+                        <a href="https://www.facebook.com/" target="_blank" rel="noopener" class="fs-5"
+                            aria-label="SORELLE 24 on Facebook"><i class="bi bi-facebook" aria-hidden="true"></i></a>
+                    </div>
+                    <div class="mt-4">
+                        <a class="footer-download" href="https://github.com/jawadiftikhar-dev/sorelle-24-restaurant-theme" target="_blank" rel="noopener">
+                            <i class="bi bi-github" aria-hidden="true"></i> Download this theme
+                        </a>
+                        <div class="footer-hours mt-2">Free &amp; open source - HTML, CSS, Bootstrap 5.</div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3 col-lg-2 text-start">
+                    <h2 class="footer-heading">Explore</h2>
+                    <ul>
+                        <li><a href="menu.html">Menu</a></li>
+                        <li><a href="experiences.html">Experiences</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="journal.html">Journal</a></li>
+                        <li><a href="about.html">About</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 col-md-3 col-lg-2 text-start">
+                    <h2 class="footer-heading">Visit</h2>
+                    <ul>
+                        <li><a href="reserve.html">Reservations</a></li>
+                        <li><a href="experiences.html#private-dining">Private events</a></li>
+                        <li><a href="experiences.html#gift-cards">Gift cards</a></li>
+                        <li><a href="about.html#careers">Careers</a></li>
+                        <li><a href="about.html#press">Press</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-6 col-lg-3 text-start">
+                    <h2 class="footer-heading">Contact</h2>
+                    <ul>
+                        <li><a href="contact.html">28 Rue des Archives<br />75004 Paris, France</a></li>
+                        <li><a href="tel:+33142782900">+33 1 42 78 29 00</a></li>
+                        <li><a href="mailto:table@sorelle24.fr">table@sorelle24.fr</a></li>
+                        <li class="footer-hours">TUE–SAT • 19:00–23:30</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom d-flex flex-wrap justify-content-between gap-3">
+                <div>© <span data-year>2026</span> <a href="index.html" style="color: var(--gold-2);">SORELLE 24</a>.
+                    Built by <a href="https://www.jawadiftikhar.com/" target="_blank" rel="noopener"
+                        style="color: var(--gold-2);">Jawad Iftikhar</a>.
+                </div>
+                <div class="d-flex flex-wrap gap-4">
+                    <a href="privacy.html">Privacy</a>
+                    <a href="terms.html">Terms</a>
+                    <a href="accessibility.html">Accessibility</a>
+                    <a href="https://www.jawadiftikhar.com/projects/sorelle-24-theme" target="_blank"
+                        rel="noopener">Theme</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cart Offcanvas -->
+    <div class="offcanvas offcanvas-end" id="cartOffcanvas" tabindex="-1" aria-labelledby="cartOffcanvasTitle">
+        <div class="offcanvas-header border-bottom">
+            <h2 class="offcanvas-title serif fs-4" id="cartOffcanvasTitle">Your Selections</h2>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body" id="cartOffcanvasBody"></div>
+        <div class="offcanvas-footer p-4 border-top" id="cartOffcanvasFooter" style="display: none">
+            <div class="d-flex justify-content-between mb-3">
+                <span>Estimated total</span>
+                <span class="serif fs-4 text-sage" id="cartTotal"></span>
+            </div>
+            <a href="reserve.html" class="btn btn-primary w-100">Continue to Reservation</a>
+        </div>
+    </div>
+
+    <!-- Search Offcanvas -->
+    <div class="offcanvas offcanvas-top" id="searchOffcanvas" tabindex="-1" aria-labelledby="searchTitle">
+        <div class="container py-5">
+            <h2 class="visually-hidden" id="searchTitle">Search SORELLE 24</h2>
+            <div class="d-flex align-items-center gap-3">
+                <i class="bi bi-search fs-4" aria-hidden="true"></i>
+                <label for="searchInput" class="visually-hidden">Search dishes, pages and wine</label>
+                <input type="search" class="form-control form-control-lg border-0 bg-transparent"
+                    placeholder="Search dishes, pages, wine…" id="searchInput" autocomplete="off" />
+                <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close search"></button>
+            </div>
+            <div class="mt-3 text-muted small" id="searchHint">
+                Try “truffle”, “wine” or “reserve”.
+            </div>
+            <div id="searchResults" class="search-results mt-3" aria-live="polite"></div>
+        </div>
+    </div>
+
+    <script src="./assets/vendor/bootstrap/bootstrap.bundle.min.js" defer></script>
+    <script src="./scripts/main.js" defer></script>
+
+</body>
+
+</html>

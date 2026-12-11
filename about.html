@@ -1,0 +1,824 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About the House | SORELLE 24 Paris</title>
+    <meta name="description"
+        content="Meet the people behind SORELLE 24: chef Amélie Durand, the kitchen brigade, the Fontainebleau garden and the philosophy of a 28-seat Paris tasting house." />
+    <link rel="canonical" href="https://jawadiftikhar-dev.github.io/sorelle-24-restaurant-theme/about.html" />
+    <meta name="theme-color" content="#f8f5f1" />
+    <meta name="robots" content="index, follow" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="SORELLE 24" />
+    <meta property="og:title" content="About the House | SORELLE 24 Paris" />
+    <meta property="og:description"
+        content="Chef Amélie Durand, the brigade, the garden and the philosophy behind 28 seats in the Marais." />
+    <meta property="og:url" content="https://jawadiftikhar-dev.github.io/sorelle-24-restaurant-theme/about.html" />
+    <meta property="og:image"
+        content="https://jawadiftikhar-dev.github.io/sorelle-24-restaurant-theme/assets/images/photo-1414235077428-338989a2e8c0-w1200.jpg" />
+    <meta property="og:image:alt" content="The dining room at SORELLE 24, Paris" />
+    <meta property="og:locale" content="en_US" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="About the House | SORELLE 24 Paris" />
+    <meta name="twitter:description" content="The people, the philosophy and the garden behind SORELLE 24." />
+    <meta name="twitter:image"
+        content="https://jawadiftikhar-dev.github.io/sorelle-24-restaurant-theme/assets/images/photo-1414235077428-338989a2e8c0-w1200.jpg" />
+
+    <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
+    <link rel="manifest" href="./site.webmanifest" />
+
+    <link href="./assets/vendor/bootstrap/bootstrap.min.css" rel="stylesheet" />
+    <link href="./assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet" />
+
+    <link rel="preload" href="./assets/fonts/instrument-sans-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="./assets/fonts/playfair-display-500-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="./styles/fonts.css">
+    <link rel="stylesheet" href="./styles/design-system.css">
+    <link rel="stylesheet" href="./styles/global.css">
+    <link rel="stylesheet" href="./styles/main.css">
+    <link rel="stylesheet" href="./styles/pages.css">
+    <link rel="stylesheet" href="./styles/responsive.css">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "AboutPage",
+      "name": "About the House - SORELLE 24",
+      "url": "https://jawadiftikhar-dev.github.io/sorelle-24-restaurant-theme/about.html",
+      "mainEntity": {
+        "@type": "Restaurant",
+        "name": "SORELLE 24",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "28 Rue des Archives",
+          "addressLocality": "Paris",
+          "postalCode": "75004",
+          "addressCountry": "FR"
+        },
+        "telephone": "+33 1 42 78 29 00",
+        "servesCuisine": "Contemporary French"
+      }
+    }
+    </script>
+</head>
+
+<body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <!-- Topbar -->
+    <div class="topbar py-2 small">
+        <div class="container d-flex justify-content-between align-items-center gap-3">
+            <div>
+                <a href="contact.html">28 Rue des Archives, Paris</a> •
+                <a href="tel:+33142782900">+33 1 42 78 29 00</a>
+            </div>
+            <div class="d-none d-md-block">TUE–SAT • 19:00–23:30</div>
+        </div>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-xl sticky-top" id="navbar" aria-label="Primary">
+        <div class="container">
+            <a class="nav-brand" href="index.html">SORELLE 24 <span>PARIS</span></a>
+
+            <div class="d-flex align-items-center gap-2 gap-lg-3">
+                <div class="d-none d-xl-flex gap-1 align-items-center">
+                    <a class="nav-link" href="about.html" aria-current="page">About</a>
+                    <a class="nav-link" href="menu.html">Menu</a>
+                    <a class="nav-link" href="experiences.html">Experiences</a>
+                    <a class="nav-link" href="gallery.html">Gallery</a>
+                    <a class="nav-link" href="journal.html">Journal</a>
+                    <a class="nav-link" href="contact.html">Contact</a>
+                    <a class="nav-link" href="https://github.com/jawadiftikhar-dev/sorelle-24-restaurant-theme" target="_blank" rel="noopener">Download</a>
+                </div>
+
+                <button class="cart-btn" type="button" data-bs-toggle="offcanvas" data-bs-target="#cartOffcanvas"
+                    aria-controls="cartOffcanvas" aria-label="Open your selections">
+                    <i class="bi bi-bag" aria-hidden="true"></i>
+                    <span class="cart-badge" id="cartBadge" aria-hidden="true">0</span>
+                </button>
+
+                <button class="btn btn-outline nav-icon-btn" type="button" data-bs-toggle="offcanvas"
+                    data-bs-target="#searchOffcanvas" aria-controls="searchOffcanvas" aria-label="Search the site">
+                    <i class="bi bi-search" aria-hidden="true"></i>
+                </button>
+
+                <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu"
+                    aria-controls="navMenu" aria-expanded="false" aria-label="Open navigation menu">
+                    <i class="bi bi-list fs-2" aria-hidden="true"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="collapse navbar-collapse" id="navMenu">
+        <div class="container d-xl-none py-3 bg-white border-top">
+            <div class="d-flex flex-column gap-2">
+                <a class="nav-link" href="about.html">About</a>
+                <a class="nav-link" href="menu.html">Menu</a>
+                <a class="nav-link" href="experiences.html">Experiences</a>
+                <a class="nav-link" href="gallery.html">Gallery</a>
+                <a class="nav-link" href="journal.html">Journal</a>
+                <a class="nav-link" href="contact.html">Contact</a>
+                <a class="nav-link" href="https://github.com/jawadiftikhar-dev/sorelle-24-restaurant-theme" target="_blank" rel="noopener">Download this theme</a>
+                <a class="btn btn-primary mt-2" href="reserve.html">Reserve a Seat</a>
+            </div>
+        </div>
+    </div>
+
+    <main id="main">
+
+        <!-- Page hero -->
+        <header class="page-hero">
+            <div class="container">
+                <nav class="crumbs" aria-label="Breadcrumb">
+                    <ol>
+                        <li><a href="index.html">Home</a></li>
+                        <li><span aria-current="page">About</span></li>
+                    </ol>
+                </nav>
+                <div class="row align-items-end g-4">
+                    <div class="col-lg-8">
+                        <span class="eyebrow">The House</span>
+                        <h1>A house of quiet precision.</h1>
+                        <p class="lead-muted">
+                            SORELLE 24 is a 28-seat tasting house in the Marais. One chef, one menu,
+                            and a kitchen that treats time as an ingredient.
+                        </p>
+                    </div>
+                    <div class="col-lg-4">
+                        <div class="page-hero-aside">
+                            <div class="page-hero-meta">
+                                <div><span>Founded</span><strong>2014</strong></div>
+                                <div><span>Seats</span><strong>28</strong></div>
+                                <div><span>Recognition</span><strong>★★★ Michelin</strong></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Story -->
+        <section class="section" id="story">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-6 reveal">
+                        <div class="position-relative">
+                            <div class="about-grid">
+                                <img class="tall"
+                                    src="./assets/images/photo-1414235077428-338989a2e8c0-w700.jpg"
+                                    alt="The dining room at SORELLE 24" loading="lazy" decoding="async" />
+                                <img class="short"
+                                    src="./assets/images/photo-1559339352-11d035aa65de-w500.jpg"
+                                    alt="Chef plating a course at the pass" loading="lazy" decoding="async" />
+                                <img class="short"
+                                    src="./assets/images/photo-1551782450-a2132b4ba21d-w500.jpg"
+                                    alt="A finished plate of seasonal vegetables" loading="lazy" decoding="async" />
+                            </div>
+                            <div class="stat-float">
+                                <div class="n">15</div>
+                                <div>
+                                    <strong>Years of</strong>
+                                    <div class="small text-muted">Culinary Excellence</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 reveal">
+                        <span class="eyebrow">Our Story</span>
+                        <h2 class="h-title">
+                            Where tradition meets <span class="text-gold">modern craft</span>
+                        </h2>
+                        <p class="lead-muted mt-3">
+                            Born from a love of fire-kissed cooking and honest ingredients,
+                            SORELLE 24 has spent over a decade redefining fine dining in Paris.
+                            Every dish tells a story - sourced from nearby farmers, aged
+                            in-house, and finished with meticulous precision.
+                        </p>
+                        <p class="text-muted mt-3">
+                            The house began as a twelve-seat counter behind a Marais bakery.
+                            Today it holds twenty-eight seats, three Michelin stars and a
+                            waiting list measured in months - but the promise has not changed:
+                            one room, one menu, one evening at a time.
+                        </p>
+                        <div class="row mt-4">
+                            <div class="col-sm-6">
+                                <div class="tick">
+                                    <i class="bi bi-check-circle-fill" aria-hidden="true"></i>
+                                    <div>
+                                        <strong>Locally Sourced</strong>
+                                        <div class="small text-muted">Daily fresh regional produce</div>
+                                    </div>
+                                </div>
+                                <div class="tick">
+                                    <i class="bi bi-check-circle-fill" aria-hidden="true"></i>
+                                    <div>
+                                        <strong>Open-Flame Kitchen</strong>
+                                        <div class="small text-muted">Wood-fired to perfection</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-sm-6">
+                                <div class="tick">
+                                    <i class="bi bi-check-circle-fill" aria-hidden="true"></i>
+                                    <div>
+                                        <strong>300+ Wine Cellar</strong>
+                                        <div class="small text-muted">Rare curated vintages</div>
+                                    </div>
+                                </div>
+                                <div class="tick">
+                                    <i class="bi bi-check-circle-fill" aria-hidden="true"></i>
+                                    <div>
+                                        <strong>Crafted with Heart</strong>
+                                        <div class="small text-muted">Hospitality in every detail</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="d-flex flex-wrap align-items-center gap-4 mt-4">
+                            <a href="menu.html" class="btn btn-ghost btn-lg">Explore the menu</a>
+                            <div>
+                                <div class="sign">Amélie Durand</div>
+                                <div class="small text-muted">Founder &amp; Executive Chef</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Philosophy -->
+        <section class="section bg-sand" id="philosophy">
+            <div class="container">
+                <div class="section-head-row">
+                    <div class="section-head">
+                        <span class="eyebrow">Our Philosophy</span>
+                        <h2 class="serif display-5 mt-2 mb-0">
+                            Less is everything.<br />We remove what doesn’t matter.
+                        </h2>
+                    </div>
+                    <p class="text-muted mb-0" style="max-width: 42ch">
+                        SORELLE 24 exists to serve one tailored meal. No complex à la carte,
+                        no compromises. Every plate is a sentence in a story that lasts three
+                        hours.
+                    </p>
+                </div>
+
+                <div class="philo-grid">
+                    <div class="philo-card reveal">
+                        <div class="text-sage mb-3" style="font-size: 2.4rem; font-family: var(--serif);">01</div>
+                        <h3 class="h5">One table. One menu.</h3>
+                        <p class="text-muted small mb-0">
+                            Everyone eats the same fourteen-course journey. It creates
+                            conversation and community.
+                        </p>
+                    </div>
+                    <div class="philo-card reveal">
+                        <div class="text-sage mb-3" style="font-size: 2.4rem; font-family: var(--serif);">02</div>
+                        <h3 class="h5">Time is an ingredient.</h3>
+                        <p class="text-muted small mb-0">
+                            We age, ferment, and cure for weeks and months. Speed is the enemy
+                            of depth.
+                        </p>
+                    </div>
+                    <div class="philo-card reveal">
+                        <div class="text-sage mb-3" style="font-size: 2.4rem; font-family: var(--serif);">03</div>
+                        <h3 class="h5">Nothing is wasted.</h3>
+                        <p class="text-muted small mb-0">
+                            Every scrap becomes broth, vinegar, or soil. Our waste goes back to
+                            the garden.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Chef -->
+        <section class="section" id="chef">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-6 mb-4 mb-lg-0">
+                        <div class="chef-wrap">
+                            <img src="./assets/images/photo-1577219491135-ce391730fb2c-w900.jpg"
+                                class="chef-img" alt="Chef Amélie Durand in the kitchen" loading="lazy"
+                                decoding="async" />
+                            <div class="chef-card-float">
+                                <div class="small text-uppercase text-olive fw-semibold mb-2"
+                                    style="letter-spacing: 0.15em; font-size: 0.65rem">Chef Patron</div>
+                                <h3 class="h5 mb-2">Amélie Durand</h3>
+                                <p class="text-muted-2 small mb-0">
+                                    L'Arpège · Noma · Ryugin<br />Paris, since 2014
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <span class="eyebrow">The Kitchen</span>
+                        <h2 class="section-title mt-2 mb-4">Built on craft,<br />not ego.</h2>
+                        <p class="text-muted-2 fs-5">
+                            Trained at L'Arpège, Noma, and Ryugin, Chef Durand returned to
+                            Paris with a single conviction: remove the noise, amplify the taste.
+                        </p>
+                        <p class="text-muted-2">
+                            Her team of fourteen works a balanced four-day week - because
+                            rested cooks produce culinary artwork. There are no shortcuts, no
+                            pre-plated sauces, and no freezing. Every plate leaves the pass at
+                            its peak.
+                        </p>
+                        <div class="row mt-4 g-3">
+                            <div class="col-sm-6">
+                                <div class="p-3 bg-cream-2 rounded-3 h-100">
+                                    <i class="bi bi-award text-olive me-2" aria-hidden="true"></i><strong>Chef of the
+                                        Year</strong><br />
+                                    <span class="small text-muted-2">Gault &amp; Millau, 2023</span>
+                                </div>
+                            </div>
+                            <div class="col-sm-6">
+                                <div class="p-3 bg-cream-2 rounded-3 h-100">
+                                    <i class="bi bi-trophy text-olive me-2" aria-hidden="true"></i><strong>World's 50
+                                        Best</strong><br />
+                                    <span class="small text-muted-2">#11, 2024</span>
+                                </div>
+                            </div>
+                        </div>
+                        <a href="journal.html" class="btn btn-ghost mt-4">Read the journal</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- The Day -->
+        <section class="section" id="the-day">
+            <div class="container">
+                <div class="row mb-5 align-items-end">
+                    <div class="col-lg-6">
+                        <span class="eyebrow">The Day</span>
+                        <h2 class="serif display-6 mt-2">From soil to plate.</h2>
+                        <p class="text-muted mb-0">
+                            Every detail of the timeline is closely monitored to protect our
+                            zero-waste and hyper-seasonal philosophy.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="row align-items-center">
+                    <div class="col-lg-6 mb-4">
+                        <div class="timeline">
+                            <div class="timeline-item reveal">
+                                <div class="timeline-dot"></div>
+                                <strong>04:45</strong> — Market run at Rungis with the produce buyer
+                            </div>
+                            <div class="timeline-item reveal">
+                                <div class="timeline-dot"></div>
+                                <strong>08:30</strong> — Ferments, broths, and bread begin
+                            </div>
+                            <div class="timeline-item reveal">
+                                <div class="timeline-dot"></div>
+                                <strong>14:00</strong> — Team tasting of the new menu
+                            </div>
+                            <div class="timeline-item reveal">
+                                <div class="timeline-dot"></div>
+                                <strong>17:30</strong> — Final plating rehearsal
+                            </div>
+                            <div class="timeline-item reveal">
+                                <div class="timeline-dot"></div>
+                                <strong>19:00</strong> — Doors open. The room goes quiet.
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 reveal">
+                        <div class="creative-pass-box">
+                            <img class="creative-pass-img"
+                                src="./assets/images/photo-1559339352-11d035aa65de-w800.jpg"
+                                alt="Artisanal plating at the pass" loading="lazy" decoding="async" />
+                            <blockquote class="creative-pass-quote">
+                                "Complexity is simple. Executing true simplicity with absolute,
+                                quiet precision is the hardest discipline in the kitchen."
+                            </blockquote>
+                            <div class="mt-4 pt-3 border-top d-flex justify-content-between align-items-center flex-wrap gap-2">
+                                <div>
+                                    <div class="small text-muted text-uppercase fw-semibold"
+                                        style="letter-spacing: 0.1em">Kitchen Focus</div>
+                                    <strong class="text-sage">Daily Live Rehearsals</strong>
+                                </div>
+                                <span class="badge rounded-pill bg-cream text-sage border py-2 px-3">Standard
+                                    Operating</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Garden -->
+        <section class="section bg-sand" id="garden">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-6 reveal order-lg-2">
+                        <div class="position-relative mb-4 mb-lg-0">
+                            <img src="./assets/images/photo-1466692476868-aef1dfb1e735-w900.jpg"
+                                class="rounded-4 shadow-lg w-100" style="aspect-ratio: 4/3; object-fit: cover"
+                                alt="The kitchen garden at the Fontainebleau estate" loading="lazy"
+                                decoding="async" />
+                            <div class="position-absolute bottom-0 end-0 p-4 bg-white rounded-4 m-3 shadow-sm"
+                                style="max-width: 250px">
+                                <div class="small text-sage fw-semibold">
+                                    <i class="bi bi-geo-alt-fill" aria-hidden="true"></i> FONTAINEBLEAU
+                                </div>
+                                <div class="fw-semibold">1.2 Hectares</div>
+                                <div class="text-muted small">Our private farming estate</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 reveal order-lg-1">
+                        <span class="eyebrow">Terroir Sourcing</span>
+                        <h2 class="h-title">The Fontainebleau kitchen estate</h2>
+                        <p class="lead-muted mt-3">
+                            Sustaining 100% micro-seasonality requires hands-on dedication.
+                            Situated just south of Paris, our private estate supplies the kitchen
+                            with rare heirloom herbs, biodynamic micro-vegetables, and wild edible
+                            blossoms daily.
+                        </p>
+
+                        <ul class="garden-tick-list mt-4">
+                            <li>
+                                <i class="bi bi-flower1" aria-hidden="true"></i>
+                                <div>
+                                    <strong>Heirloom Botanical Roots</strong>
+                                    <div class="small text-muted">Reviving dozens of lost French botanical species.</div>
+                                </div>
+                            </li>
+                            <li>
+                                <i class="bi bi-droplet-half" aria-hidden="true"></i>
+                                <div>
+                                    <strong>Natural Spring Rainwater Storage</strong>
+                                    <div class="small text-muted">Self-sufficient, natural crop hydration.</div>
+                                </div>
+                            </li>
+                            <li>
+                                <i class="bi bi-sun-fill" aria-hidden="true"></i>
+                                <div>
+                                    <strong>Harvested at Dawn</strong>
+                                    <div class="small text-muted">Hand-picked at 5:00 AM to reach the pass by noon.</div>
+                                </div>
+                            </li>
+                        </ul>
+                        <a href="menu.html" class="btn btn-outline mt-2">See what’s in season</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Team -->
+        <section class="section" id="team">
+            <div class="container">
+                <div class="section-head-row">
+                    <div class="section-head">
+                        <span class="eyebrow">The Brigade</span>
+                        <h2 class="serif display-6 mt-2 mb-0">The artisans behind the pass.</h2>
+                    </div>
+                    <a href="about.html#careers" class="btn btn-ghost">Join the team</a>
+                </div>
+
+                <div class="row">
+                    <div class="col-md-6 col-lg-3 mb-4 reveal">
+                        <div class="chef">
+                            <img src="./assets/images/photo-1577219491135-ce391730fb2c-w500.jpg"
+                                alt="Chef Amélie Durand" loading="lazy" decoding="async" />
+                            <div class="body">
+                                <div class="role">Executive Chef</div>
+                                <h3>Amélie Durand</h3>
+                                <div class="soc">
+                                    <a href="https://www.instagram.com/" target="_blank" rel="noopener"
+                                        aria-label="SORELLE 24 on Instagram"><i class="bi bi-instagram"
+                                            aria-hidden="true"></i></a>
+                                    <a href="https://x.com/" target="_blank" rel="noopener"
+                                        aria-label="SORELLE 24 on X"><i class="bi bi-twitter-x"
+                                            aria-hidden="true"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-3 mb-4 reveal">
+                        <div class="chef">
+                            <img src="./assets/images/photo-1583394293214-28ded15ee548-w500.jpg"
+                                alt="Pastry chef Élise Laurent" loading="lazy" decoding="async" />
+                            <div class="body">
+                                <div class="role">Pastry Chef</div>
+                                <h3>Élise Laurent</h3>
+                                <div class="soc">
+                                    <a href="https://www.instagram.com/" target="_blank" rel="noopener"
+                                        aria-label="SORELLE 24 on Instagram"><i class="bi bi-instagram"
+                                            aria-hidden="true"></i></a>
+                                    <a href="https://x.com/" target="_blank" rel="noopener"
+                                        aria-label="SORELLE 24 on X"><i class="bi bi-twitter-x"
+                                            aria-hidden="true"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-3 mb-4 reveal">
+                        <div class="chef">
+                            <img src="./assets/images/photo-1581299894007-aaa50297cf16-w500.jpg"
+                                alt="Head sommelier Hiro Tanaka" loading="lazy" decoding="async" />
+                            <div class="body">
+                                <div class="role">Head Sommelier</div>
+                                <h3>Hiro Tanaka</h3>
+                                <div class="soc">
+                                    <a href="https://www.instagram.com/" target="_blank" rel="noopener"
+                                        aria-label="SORELLE 24 on Instagram"><i class="bi bi-instagram"
+                                            aria-hidden="true"></i></a>
+                                    <a href="https://x.com/" target="_blank" rel="noopener"
+                                        aria-label="SORELLE 24 on X"><i class="bi bi-twitter-x"
+                                            aria-hidden="true"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-3 mb-4 reveal">
+                        <div class="chef">
+                            <img src="./assets/images/photo-1559339352-11d035aa65de-w500.jpg"
+                                alt="Grill master Sofia Reyes" loading="lazy" decoding="async" />
+                            <div class="body">
+                                <div class="role">Grill Master</div>
+                                <h3>Sofia Reyes</h3>
+                                <div class="soc">
+                                    <a href="https://www.instagram.com/" target="_blank" rel="noopener"
+                                        aria-label="SORELLE 24 on Instagram"><i class="bi bi-instagram"
+                                            aria-hidden="true"></i></a>
+                                    <a href="https://x.com/" target="_blank" rel="noopener"
+                                        aria-label="SORELLE 24 on X"><i class="bi bi-twitter-x"
+                                            aria-hidden="true"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sustainability -->
+        <section class="section bg-sand" id="sustainability">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-5">
+                        <span class="eyebrow">Sustainability</span>
+                        <h2 class="serif display-6 mt-2">We measure what matters.</h2>
+                        <p class="text-muted mt-3">
+                            We track every gram of waste, every kilometre travelled by
+                            ingredients, and every litre of water used.
+                        </p>
+                    </div>
+                    <div class="col-lg-7">
+                        <div class="sust-grid">
+                            <div class="sust-item reveal">
+                                <div class="sust-num">98</div>
+                                <div class="small text-muted mt-1">Percent of waste composted or reused</div>
+                            </div>
+                            <div class="sust-item reveal">
+                                <div class="sust-num">4.2</div>
+                                <div class="small text-muted mt-1">km average ingredient travel distance</div>
+                            </div>
+                            <div class="sust-item reveal">
+                                <div class="sust-num">0</div>
+                                <div class="small text-muted mt-1">Single-use plastic in the kitchen</div>
+                            </div>
+                            <div class="sust-item reveal">
+                                <div class="sust-num">82</div>
+                                <div class="small text-muted mt-1">Percent of energy from rooftop solar</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Milestones -->
+        <section class="section" id="milestones">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-5">
+                        <span class="eyebrow">A Short History</span>
+                        <h2 class="serif display-6 mt-2">Twelve years, one table.</h2>
+                        <p class="text-muted">The house has grown slowly and deliberately. These are the moments that shaped it.</p>
+                    </div>
+                    <div class="col-lg-7">
+                        <div class="timeline">
+                            <div class="timeline-item reveal">
+                                <div class="timeline-dot"></div>
+                                <strong>2014</strong> — SORELLE 24 opens as a twelve-seat counter in the Marais
+                            </div>
+                            <div class="timeline-item reveal">
+                                <div class="timeline-dot"></div>
+                                <strong>2017</strong> — First Michelin star; the kitchen moves to a single tasting menu
+                            </div>
+                            <div class="timeline-item reveal">
+                                <div class="timeline-dot"></div>
+                                <strong>2019</strong> — The Fontainebleau garden is planted to supply the pass
+                            </div>
+                            <div class="timeline-item reveal">
+                                <div class="timeline-dot"></div>
+                                <strong>2023</strong> — Chef Durand named Chef of the Year by Gault &amp; Millau
+                            </div>
+                            <div class="timeline-item reveal">
+                                <div class="timeline-dot"></div>
+                                <strong>2024</strong> — #11 on The World's 50 Best Restaurants list
+                            </div>
+                            <div class="timeline-item reveal">
+                                <div class="timeline-dot"></div>
+                                <strong>2025</strong> — Third Michelin star and the Salon Privé opens
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Press -->
+        <section class="section bg-sand" id="press">
+            <div class="container text-center">
+                <span class="eyebrow">In the Press</span>
+                <h2 class="serif display-6 mt-2 mb-4">Written about, quietly.</h2>
+                <div class="press-grid">
+                    <div class="press-item">The New York Times</div>
+                    <div class="press-item">Le Monde</div>
+                    <div class="press-item">Financial Times</div>
+                    <div class="press-item">Condé Nast Traveler</div>
+                    <div class="press-item">The Guardian</div>
+                </div>
+                <p class="mt-4 text-muted small mb-0">
+                    “The most important table in France right now.” — The New York Times
+                </p>
+                <p class="text-muted small mt-2">
+                    Press enquiries: <a href="mailto:press@sorelle24.fr" class="text-sage">press@sorelle24.fr</a>
+                </p>
+            </div>
+        </section>
+
+        <!-- Careers -->
+        <section class="section-sm" id="careers">
+            <div class="container">
+                <div class="careers">
+                    <div class="row align-items-center">
+                        <div class="col-lg-8">
+                            <span class="eyebrow">Careers</span>
+                            <h2 class="section-title mt-2 mb-3">Join a team that cares about craft, not ego.</h2>
+                            <p class="text-muted-2 mb-0">
+                                Four-day work weeks, premium health coverage, and stages are
+                                welcome. Open roles available year-round.
+                            </p>
+                        </div>
+                        <div class="col-lg-4 text-lg-end mt-4 mt-lg-0">
+                            <a href="mailto:careers@sorelle24.fr" class="btn btn-olive">View open roles</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <section class="section-sm pt-0">
+            <div class="container">
+                <div class="cta-band">
+                    <div>
+                        <span class="eyebrow">Reservations</span>
+                        <h2>Twenty-eight seats. One table waiting.</h2>
+                        <p>Bookings open 90 days in advance. The tasting menu is served Tuesday to Saturday.</p>
+                    </div>
+                    <a href="reserve.html" class="btn btn-primary btn-lg">Reserve your seat</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-5 text-start">
+                    <a class="footer-brand d-inline-block mb-3" href="index.html">SORELLE 24</a>
+                    <p style="max-width: 38ch; opacity: 0.75">
+                        A modern French tasting atelier in the heart of Paris. 28 seats,
+                        three Michelin stars, reservations essential.
+                    </p>
+                    <div class="d-flex gap-3 mt-4">
+                        <a href="https://www.instagram.com/" target="_blank" rel="noopener" class="fs-5"
+                            aria-label="SORELLE 24 on Instagram"><i class="bi bi-instagram" aria-hidden="true"></i></a>
+                        <a href="https://www.tiktok.com/" target="_blank" rel="noopener" class="fs-5"
+                            aria-label="SORELLE 24 on TikTok"><i class="bi bi-tiktok" aria-hidden="true"></i></a>
+                        <a href="https://www.youtube.com/" target="_blank" rel="noopener" class="fs-5"
+                            aria-label="SORELLE 24 on YouTube"><i class="bi bi-youtube" aria-hidden="true"></i></a>
+                        <a href="https://www.facebook.com/" target="_blank" rel="noopener" class="fs-5"
+                            aria-label="SORELLE 24 on Facebook"><i class="bi bi-facebook" aria-hidden="true"></i></a>
+                    </div>
+                    <div class="mt-4">
+                        <a class="footer-download" href="https://github.com/jawadiftikhar-dev/sorelle-24-restaurant-theme" target="_blank" rel="noopener">
+                            <i class="bi bi-github" aria-hidden="true"></i> Download this theme
+                        </a>
+                        <div class="footer-hours mt-2">Free &amp; open source - HTML, CSS, Bootstrap 5.</div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3 col-lg-2 text-start">
+                    <h2 class="footer-heading">Explore</h2>
+                    <ul>
+                        <li><a href="menu.html">Menu</a></li>
+                        <li><a href="experiences.html">Experiences</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="journal.html">Journal</a></li>
+                        <li><a href="about.html">About</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 col-md-3 col-lg-2 text-start">
+                    <h2 class="footer-heading">Visit</h2>
+                    <ul>
+                        <li><a href="reserve.html">Reservations</a></li>
+                        <li><a href="experiences.html#private-dining">Private events</a></li>
+                        <li><a href="experiences.html#gift-cards">Gift cards</a></li>
+                        <li><a href="about.html#careers">Careers</a></li>
+                        <li><a href="about.html#press">Press</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-6 col-lg-3 text-start">
+                    <h2 class="footer-heading">Contact</h2>
+                    <ul>
+                        <li><a href="contact.html">28 Rue des Archives<br />75004 Paris, France</a></li>
+                        <li><a href="tel:+33142782900">+33 1 42 78 29 00</a></li>
+                        <li><a href="mailto:table@sorelle24.fr">table@sorelle24.fr</a></li>
+                        <li class="footer-hours">TUE–SAT • 19:00–23:30</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom d-flex flex-wrap justify-content-between gap-3">
+                <div>© <span data-year>2026</span> <a href="index.html" style="color: var(--gold-2);">SORELLE 24</a>.
+                    Built by <a href="https://www.jawadiftikhar.com/" target="_blank" rel="noopener"
+                        style="color: var(--gold-2);">Jawad Iftikhar</a>.
+                </div>
+                <div class="d-flex flex-wrap gap-4">
+                    <a href="privacy.html">Privacy</a>
+                    <a href="terms.html">Terms</a>
+                    <a href="accessibility.html">Accessibility</a>
+                    <a href="https://www.jawadiftikhar.com/projects/sorelle-24-theme" target="_blank"
+                        rel="noopener">Theme</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Reserve (Mobile Only) -->
+    <a href="reserve.html" class="fab"><i class="bi bi-calendar-check" aria-hidden="true"></i> Reserve a Seat</a>
+
+    <!-- Back to Top Button -->
+    <button id="toTop" class="btn rounded-circle position-fixed shadow-lg back-to-top" type="button"
+        aria-label="Back to top">
+        <i class="bi bi-arrow-up" aria-hidden="true"></i>
+    </button>
+
+    <!-- Cart Offcanvas -->
+    <div class="offcanvas offcanvas-end" id="cartOffcanvas" tabindex="-1" aria-labelledby="cartOffcanvasTitle">
+        <div class="offcanvas-header border-bottom">
+            <h2 class="offcanvas-title serif fs-4" id="cartOffcanvasTitle">Your Selections</h2>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body" id="cartOffcanvasBody"></div>
+        <div class="offcanvas-footer p-4 border-top" id="cartOffcanvasFooter" style="display: none">
+            <div class="d-flex justify-content-between mb-3">
+                <span>Estimated total</span>
+                <span class="serif fs-4 text-sage" id="cartTotal"></span>
+            </div>
+            <a href="reserve.html" class="btn btn-primary w-100">Continue to Reservation</a>
+        </div>
+    </div>
+
+    <!-- Search Offcanvas -->
+    <div class="offcanvas offcanvas-top" id="searchOffcanvas" tabindex="-1" aria-labelledby="searchTitle">
+        <div class="container py-5">
+            <h2 class="visually-hidden" id="searchTitle">Search SORELLE 24</h2>
+            <div class="d-flex align-items-center gap-3">
+                <i class="bi bi-search fs-4" aria-hidden="true"></i>
+                <label for="searchInput" class="visually-hidden">Search dishes, pages and wine</label>
+                <input type="search" class="form-control form-control-lg border-0 bg-transparent"
+                    placeholder="Search dishes, pages, wine…" id="searchInput" autocomplete="off" />
+                <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close search"></button>
+            </div>
+            <div class="mt-3 text-muted small" id="searchHint">
+                Try “truffle”, “wine” or “reserve”.
+            </div>
+            <div id="searchResults" class="search-results mt-3" aria-live="polite"></div>
+        </div>
+    </div>
+
+    <script src="./assets/vendor/bootstrap/bootstrap.bundle.min.js" defer></script>
+    <script src="./scripts/main.js" defer></script>
+
+</body>
+
+</html>
