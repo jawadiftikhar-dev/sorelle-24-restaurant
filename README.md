@@ -26,8 +26,8 @@ tasting house in Lahore, Pakistan.
   labelled forms, reduced-motion support, AA contrast for text.
 - Performance: self-hosted fonts (only the weights used), lazy images, deferred JS,
   no third-party requests at runtime.
-- All assets are local and open source: Unsplash photography, SIL OFL fonts, MIT
-  Bootstrap and Bootstrap Icons. No paid services or API keys.
+- All assets are local: original generated imagery, SIL OFL fonts, MIT Bootstrap and
+  Bootstrap Icons. No paid services, API keys or third-party requests at runtime.
 
 ## Tech stack
 
@@ -38,7 +38,7 @@ tasting house in Lahore, Pakistan.
 | Behaviour | Vanilla JavaScript (ES2017+) |
 | Icons | Bootstrap Icons |
 | Fonts | Playfair Display, Instrument Sans (self-hosted, OFL) |
-| Images | Unsplash photography + original Recraft-generated brand imagery |
+| Images | Original imagery generated with Recraft V4.1 Flash V2 |
 
 ## Structure
 
@@ -66,7 +66,8 @@ tasting house in Lahore, Pakistan.
 │   ├── favicon.svg
 │   ├── brand/                     Generated logo options + app icons
 │   ├── fonts/                     Self-hosted woff2 subsets
-│   ├── images/                    Unsplash photography + generated scenes
+│   ├── images/                    Original generated scenes
+│   │   └── generated/
 │   ├── vendor/                    Bootstrap, Bootstrap Icons
 │   └── LICENSE.md                 Asset licenses (generated art, photos, fonts)
 ├── scripts/
@@ -145,6 +146,5 @@ CMS - I am available for hire:
 
 The code is released under the MIT license (see `LICENSE`). Generated brand imagery
 belongs to this website and its author (© 2026 Jawad Iftikhar, all rights reserved) - see
-`assets/LICENSE.md`. Photography comes from Unsplash and fonts from Google Fonts under the
-SIL Open Font License - keep their credits when you redistribute. The restaurant, its
-people, prices and awards are fictional.
+`assets/LICENSE.md`. Fonts are self-hosted under the SIL Open Font License - keep their
+credits when you redistribute. The restaurant, its people, prices and awards are fictional.
