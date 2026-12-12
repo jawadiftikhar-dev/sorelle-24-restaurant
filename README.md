@@ -38,7 +38,7 @@ tasting house in Lahore, Pakistan.
 | Behaviour | Vanilla JavaScript (ES2017+) |
 | Icons | Bootstrap Icons |
 | Fonts | Playfair Display, Instrument Sans (self-hosted, OFL) |
-| Images | Original imagery generated with Recraft V4.1 Flash V2 |
+| Images | Original brand imagery created for this project |
 
 ## Structure
 
@@ -69,7 +69,7 @@ tasting house in Lahore, Pakistan.
 │   ├── images/                    Original generated scenes
 │   │   └── generated/
 │   ├── vendor/                    Bootstrap, Bootstrap Icons
-│   └── LICENSE.md                 Asset licenses (generated art, photos, fonts)
+│   └── ASSET-LICENSES.md          Licenses for imagery, icons and fonts
 ├── scripts/
 │   ├── main.js                    Shared runtime: cart, search, FAQ, nav, home widgets
 │   └── pages.js                   Page interactions: filters, lightbox, forms
@@ -96,8 +96,7 @@ there are no CDN dependencies left.
 
 ## Brand assets
 
-`assets/brand/` contains three generated identity options, created with
-**Recraft V4.1 Flash V2** for this project:
+`assets/brand/` contains three identity options created for this project:
 
 - `logo-monogram.webp` - the mark used in the footer and for the app icons
 - `logo-emblem.webp` - an arch-and-flame emblem
@@ -105,8 +104,8 @@ there are no CDN dependencies left.
 
 Swap the footer `<img>` for another option if you prefer a different mark. The favicon is a
 hand-written SVG (`assets/favicon.svg`) and the manifest/apple-touch icons are PNG exports of
-the monogram. Generated imagery belongs to this website and its author - see
-`assets/LICENSE.md`.
+the monogram. The imagery belongs to this website and its author - see
+`assets/ASSET-LICENSES.md`.
 
 ## Make it yours
 
@@ -144,7 +143,7 @@ CMS - I am available for hire:
 
 ## License
 
-The code is released under the MIT license (see `LICENSE`). Generated brand imagery
-belongs to this website and its author (© 2026 Jawad Iftikhar, all rights reserved) - see
-`assets/LICENSE.md`. Fonts are self-hosted under the SIL Open Font License - keep their
-credits when you redistribute. The restaurant, its people, prices and awards are fictional.
+The code is released under the MIT license (see `LICENSE`). The brand imagery belongs to
+this website and its author (© 2026 Jawad Iftikhar, all rights reserved) - see
+`assets/ASSET-LICENSES.md` for imagery, icons and fonts. The restaurant, its people, prices
+and awards are fictional.
