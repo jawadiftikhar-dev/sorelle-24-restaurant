@@ -9,7 +9,8 @@ tasting menus, bistros and wine bars.
 
 If you are searching for a *free restaurant website template*, a *Bootstrap 5 restaurant
 theme*, or an *open source HTML CSS website to download*, this is it - clone it, keep the
-credit, and make it yours.
+credit, and make it yours. The demo content is SORELLE 24, a fictional 28-seat French
+tasting house in Lahore, Pakistan.
 
 ## What is included
 
@@ -37,7 +38,7 @@ credit, and make it yours.
 | Behaviour | Vanilla JavaScript (ES2017+) |
 | Icons | Bootstrap Icons |
 | Fonts | Playfair Display, Instrument Sans (self-hosted, OFL) |
-| Images | Unsplash (free license) |
+| Images | Unsplash photography + original Recraft-generated brand imagery |
 
 ## Structure
 
@@ -63,9 +64,11 @@ credit, and make it yours.
 ├── site.webmanifest
 ├── assets/
 │   ├── favicon.svg
+│   ├── brand/                     Generated logo options + app icons
 │   ├── fonts/                     Self-hosted woff2 subsets
-│   ├── images/                    Downloaded Unsplash photography
-│   └── vendor/                    Bootstrap, Bootstrap Icons
+│   ├── images/                    Unsplash photography + generated scenes
+│   ├── vendor/                    Bootstrap, Bootstrap Icons
+│   └── LICENSE.md                 Asset licenses (generated art, photos, fonts)
 ├── scripts/
 │   ├── main.js                    Shared runtime: cart, search, FAQ, nav, home widgets
 │   └── pages.js                   Page interactions: filters, lightbox, forms
@@ -89,6 +92,20 @@ python -m http.server 8080
 
 Open `http://localhost:8080`. Everything works offline once the folder is downloaded -
 there are no CDN dependencies left.
+
+## Brand assets
+
+`assets/brand/` contains three generated identity options, created with
+**Recraft V4.1 Flash V2** for this project:
+
+- `logo-monogram.webp` - the mark used in the footer and for the app icons
+- `logo-emblem.webp` - an arch-and-flame emblem
+- `logo-wordmark.webp` - a text lock-up
+
+Swap the footer `<img>` for another option if you prefer a different mark. The favicon is a
+hand-written SVG (`assets/favicon.svg`) and the manifest/apple-touch icons are PNG exports of
+the monogram. Generated imagery belongs to this website and its author - see
+`assets/LICENSE.md`.
 
 ## Make it yours
 
@@ -126,6 +143,8 @@ CMS - I am available for hire:
 
 ## License
 
-The code is released under the MIT license (see `LICENSE`). Photography comes from
-Unsplash and fonts from Google Fonts under the SIL Open Font License - keep their credits
-when you redistribute. The restaurant, its people, prices and awards are fictional.
+The code is released under the MIT license (see `LICENSE`). Generated brand imagery
+belongs to this website and its author (© 2026 Jawad Iftikhar, all rights reserved) - see
+`assets/LICENSE.md`. Photography comes from Unsplash and fonts from Google Fonts under the
+SIL Open Font License - keep their credits when you redistribute. The restaurant, its
+people, prices and awards are fictional.
