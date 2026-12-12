@@ -62,6 +62,35 @@
             }
         }
 
+        /* Very small phones */
+        @media (max-width: 400px) {
+            .nav-brand {
+                font-size: 1.2rem;
+            }
+
+            .nav-brand span {
+                font-size: 0.5rem;
+            }
+
+            .navbar .cart-btn {
+                width: 40px;
+                height: 40px;
+            }
+
+            .nav-icon-btn {
+                padding: 0.5rem 0.7rem;
+                font-size: 0.7rem;
+            }
+
+            .navbar-toggler .fs-2 {
+                font-size: 1.5rem !important;
+            }
+
+            .hero h1 {
+                font-size: 2.4rem;
+            }
+        }
+
         /* Interior pages */
         @media (max-width: 991px) {
             .page-hero-aside {
