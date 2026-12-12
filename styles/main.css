@@ -1031,37 +1031,37 @@
             transform: scale(1.08);
         }
 
-        .g-1 {
+        .gi-1 {
             grid-column: span 7;
             grid-row: span 2;
             height: 340px;
         }
 
-        .g-2 {
+        .gi-2 {
             grid-column: span 5;
             grid-row: span 1;
             height: 165px;
         }
 
-        .g-3 {
+        .gi-3 {
             grid-column: span 5;
             grid-row: span 1;
             height: 165px;
         }
 
-        .g-4 {
+        .gi-4 {
             grid-column: span 4;
             grid-row: span 1;
             height: 165px;
         }
 
-        .g-5 {
+        .gi-5 {
             grid-column: span 4;
             grid-row: span 1;
             height: 165px;
         }
 
-        .g-6 {
+        .gi-6 {
             grid-column: span 4;
             grid-row: span 1;
             height: 165px;

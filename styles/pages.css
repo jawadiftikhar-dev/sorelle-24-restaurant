@@ -452,6 +452,7 @@
     overflow: hidden;
     color: #fff;
     text-align: left;
+    cursor: pointer;
 }
 
 .gallery-tile img {

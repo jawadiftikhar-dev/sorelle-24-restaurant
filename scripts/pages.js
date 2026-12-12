@@ -72,6 +72,12 @@
 
         document.querySelectorAll(".gallery-tile").forEach((tile) => {
             tile.setAttribute("aria-label", `Open larger: ${tile.dataset.caption || "photo"}`);
+            tile.addEventListener("keydown", (event) => {
+                if (event.key === "Enter" || event.key === " ") {
+                    event.preventDefault();
+                    tile.click();
+                }
+            });
             tile.addEventListener("click", () => {
                 const img = tile.querySelector("img");
                 if (!img) return;
