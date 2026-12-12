@@ -63,7 +63,6 @@ tasting house in Lahore, Pakistan.
 ├── sitemap.xml
 ├── site.webmanifest
 ├── assets/
-│   ├── favicon.svg
 │   ├── brand/                     Generated logo options + app icons
 │   ├── fonts/                     Self-hosted woff2 subsets
 │   ├── images/                    Original generated scenes
@@ -102,9 +101,8 @@ there are no CDN dependencies left.
 - `logo-emblem.webp` - an arch-and-flame emblem
 - `logo-wordmark.webp` - a text lock-up
 
-Swap the footer `<img>` for another option if you prefer a different mark. The favicon is a
-hand-written SVG (`assets/favicon.svg`) and the manifest/apple-touch icons are PNG exports of
-the monogram. The imagery belongs to this website and its author - see
+Swap the footer `<img>` for another option if you prefer a different mark. The favicon and manifest/apple-touch
+icons are PNG exports of the monogram. The imagery belongs to this website and its author - see
 `assets/ASSET-LICENSES.md`.
 
 ## Make it yours
